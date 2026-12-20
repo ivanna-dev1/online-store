@@ -1,6 +1,3 @@
-import { Routes, Route } from "react-router-dom";
-import CatalogPage from "./pages/CatalogPage";
-import CartPage from "./pages/CartPage";
 import { useState } from "react";
 import { Header } from "./components/Header";
 import { AllRoutes } from "./components/AllRoutes";

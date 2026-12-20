@@ -75,6 +75,7 @@ export default function CartPage() {
   const [step, setStep] = useState("cart");
   const [form, setForm] = useState(emptyForm);
   const [order, setOrder] = useState(null);
+  const [submitError, setSubmitError] = useState("");
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -98,6 +99,7 @@ export default function CartPage() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
+    setSubmitError("");
     const newOrder = {
       id: Date.now().toString().slice(-8),
       date: new Date().toLocaleString("uk-UA"),
@@ -116,6 +118,8 @@ export default function CartPage() {
       const saved = JSON.parse(localStorage.getItem(ORDERS_KEY) || "[]");
       localStorage.setItem(ORDERS_KEY, JSON.stringify([...saved, newOrder]));
     } catch {
+      setSubmitError("Не вдалося зберегти замовлення. Спробуйте ще раз.");
+      return;
     }
     setOrder(newOrder);
     clearCart();
@@ -339,10 +343,18 @@ export default function CartPage() {
               />
             </Field>
 
+            {submitError && (
+              <p role="alert" className="text-red-600 font-medium mt-2">
+                {submitError}
+              </p>
+            )}
             <div className="flex flex-wrap gap-3 mt-2">
               <button
                 type="button"
-                onClick={() => setStep("cart")}
+                onClick={() => {
+                  setSubmitError("");
+                  setStep("cart");
+                }}
                 className="border border-gray-400 hover:bg-gray-100 px-5 py-2 rounded-lg"
               >
                 ← Назад до кошика

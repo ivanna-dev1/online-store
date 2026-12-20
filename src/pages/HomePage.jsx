@@ -16,11 +16,6 @@ export default function HomePage() {
     (product) => product.isNew === true,
   );
 
-  // window.scrollTo({
-  //   top: 0,
-  //   behavior: "smooth",
-  // });
-
   return (
     <div className="flex">
       {/* СЕКЦІЯ 1: Привітання та Слайдери */}
@@ -34,9 +29,6 @@ export default function HomePage() {
         </p>
         <div className="max-w-230 w-full sm:h-75 h-auto rounded-2xl flex items-center justify-center border border-pink-200 shadow-inner group transition-all">
           <PromoSlider title="Гарячі пропозиції" productList={saleProducts} />
-          {/* <span className="text-pink-300 font-bold italic text-l transition-transform">
-            🎠 Слайдер з акціями з'явиться тут...
-          </span> */}
         </div>
         <p className="text-gray-600 text-lg mt-8 mb-4 max-w-2xl text-center leading-relaxed font-medium">
           Тут ви знайдете продукти, які щойно з’явилися в асортименті: свіжі
@@ -46,9 +38,6 @@ export default function HomePage() {
         </p>
         <div className="max-w-230 w-full sm:h-75 h-auto rounded-2xl flex items-center justify-center border border-pink-200 shadow-inner group transition-all">
           <PromoSlider title="NEW!" productList={newProducts} />
-          {/* <h3 className="text-pink-600 font-bold italic text-2xl group-hover:scale-110 transition-transform">
-            🆕 Тут зʼявиться слайдер з новинками
-          </h3> */}
         </div>
         <p className="text-gray-600 text-lg mt-8 mb-4 max-w-2xl text-center leading-relaxed font-medium">
           Шукаєте ідеї для приготування смачних страв? У цьому слайдері ми

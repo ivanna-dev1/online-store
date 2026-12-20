@@ -1,6 +1,8 @@
 import { createContext, useState, useEffect } from "react";
 import products from "../products";
 
+// Контекст замінить Redux, тому окремий файл заради Fast Refresh не створюємо
+// eslint-disable-next-line react-refresh/only-export-components
 export const ProductsContext = createContext();
 export default function ProductsProvider({ children }) {
   const [allProducts, setAllProducts] = useState(() => {
