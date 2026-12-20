@@ -25,7 +25,6 @@ export const CartProvider = ({ children }) => {
     if (!isAvailable(productId)) return;
     const existInCart = cart.find((item) => item.id === productId);
     if (existInCart) {
-      console.log("Product added to cart");
       setCart(
         cart.map((item) =>
           item.id === productId
@@ -51,7 +50,6 @@ export const CartProvider = ({ children }) => {
         ),
       );
     } else {
-      console.log("Product not found in cart");
       addToCart(productId);
     }
   };
@@ -94,4 +92,6 @@ export const CartProvider = ({ children }) => {
   );
 };
 
+// Контекст замінить Redux, тому окремий файл заради Fast Refresh не створюємо
+// eslint-disable-next-line react-refresh/only-export-components
 export const useCart = () => useContext(CartContext);

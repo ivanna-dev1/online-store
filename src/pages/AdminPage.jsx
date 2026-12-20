@@ -37,12 +37,7 @@ export default function AdminPage() {
     hasDescription: false,
     hasFullDescription: false,
   });
-  //Move to separate variable
 
-  // window.scrollTo({
-  //   top: 0,
-  //   behavior: "smooth",
-  // });
   const handleChange = (e) => {
     const { name, value, type, checked } = e.target;
     setFormData((prev) => ({
@@ -158,7 +153,6 @@ export default function AdminPage() {
       (!filterOptions.hasFullDescription || product.fullDescription.length > 0)
     );
   });
-  // const isFiltering = Object.values(filterOptions).some((value) => value !== ""); // Is true if any filter is applied
   const isFiltering =
     filterOptions.searchTerm ||
     filterOptions.group ||
@@ -220,9 +214,6 @@ export default function AdminPage() {
             <p className="text-2xl font-bold text-center text-gray-500 mb-5">
               {formData.id ? "Редагування товару" : "Додавання нового товару"}
             </p>
-            {/* <p className="text-gray-500 border border-pink-200 rounded-lg p-2 pl-5 w-full">
-              id {formData.id ? formData.id : id}
-            </p> */}
             <input
               required
               type="text"

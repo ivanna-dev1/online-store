@@ -32,7 +32,6 @@ export default function ProductDetailsPage() {
         className="m-5 p-5"
       />
 
-      {/* <h1 className="text-2xl font-bold "></h1> */}
       <div className=" flex sm:flex-row flex-col justify-between border bg-white border-gray-200 rounded-2xl w-full max-w-221 h-fit p-4 gap-4 sm:items-stretch">
         <div className="relative sm:w-1/3 w-full h-64 sm:h-auto min-h-64 border border-gray-200 rounded-lg overflow-hidden">
           <ProductImage
