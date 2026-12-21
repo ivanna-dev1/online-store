@@ -1,30 +1,34 @@
-# 🍎 FreshStore — інтернет-магазин продуктів
+# 🍎 FreshStore — online grocery store
 
-Навчальний фронтенд-проєкт інтернет-магазину свіжих продуктів: каталог із пошуком і фільтрами, кошик із підрахунком знижок та проста адмін-панель.
+A learning frontend project: an online store for fresh food with a searchable and filterable catalog, a cart that calculates discounts, and a simple admin panel. The interface is in Ukrainian.
 
-## Можливості
+**Live demo:** https://freshstore-ten.vercel.app
 
-- **Каталог** із групами та підкатегоріями; фільтри зберігаються в URL, тому посиланням на відфільтрований каталог можна ділитися
-- **Пошук** за назвою (кнопка «Шукати», Enter, очищення запиту)
-- **Бічне меню** та **хлібні крихти** для навігації по категоріях
-- **Слайдери** «Гарячі пропозиції» та «NEW!» на головній сторінці (Swiper)
-- **Сторінка товару** з повним описом
-- **Кошик**: зміна кількості, ціни зі знижками та загальний чек (сума без знижок, знижка, до сплати); зберігається в `localStorage`
-- **Кабінет / адмін-панель**: додавання, редагування й видалення товарів
-- Заглушка, якщо в товару немає фото або посилання на фото не працює
-- Адаптивна верстка: кількість карток у рядку підлаштовується під ширину екрана, у шапці на вузьких екранах лишаються іконки
+## Features
 
-## Технології
+- **Catalog** with groups and subcategories; filters are kept in the URL, so a filtered catalog can be shared as a link
+- **Search** by name (search button, Enter, query reset)
+- **Sidebar** and **breadcrumbs** for category navigation
+- **Sliders** for hot deals and new products on the home page (Swiper)
+- **Product page** with the full description
+- **Cart**: quantity changes, discounted prices and a receipt (subtotal, discount, total); saved in `localStorage`
+- **Checkout** form with delivery and payment options and Ukrainian phone number validation
+- **Admin panel**: add, edit and delete products
+- Placeholder image for products with a missing or broken photo
+- Responsive layout: the number of cards per row follows the screen width, and the header shows only icons on narrow screens
+
+## Tech stack
 
 - [React 19](https://react.dev/) + [Vite](https://vite.dev/)
 - [React Router](https://reactrouter.com/)
 - [Tailwind CSS 4](https://tailwindcss.com/)
 - [Swiper](https://swiperjs.com/)
 - ESLint
+- [Vercel](https://vercel.com/) for hosting
 
-## Запуск
+## Getting started
 
-Потрібен [Node.js](https://nodejs.org/) 20.19+ або 22.12+.
+Requires [Node.js](https://nodejs.org/) 20.19+ or 22.12+.
 
 ```bash
 git clone https://github.com/ivanna-dev1/online-store.git
@@ -33,39 +37,44 @@ npm install
 npm run dev
 ```
 
-Після цього відкрийте адресу, яку покаже Vite (зазвичай `http://localhost:5173`).
+Then open the address Vite prints (usually `http://localhost:5173`).
 
-Команди виконуються в папці `client/`.
+Run all commands inside `client/`.
 
-| Команда           | Що робить                         |
-| ----------------- | --------------------------------- |
-| `npm run dev`     | Запускає сервер розробки          |
-| `npm run build`   | Збирає проєкт у папку `dist`      |
-| `npm start`       | Показує зібрану версію (`vite preview`) |
-| `npm run lint`    | Перевіряє код ESLint              |
+| Command         | What it does                                |
+| --------------- | ------------------------------------------- |
+| `npm run dev`   | Starts the development server               |
+| `npm run build` | Builds the project into `dist`              |
+| `npm start`     | Serves the built version (`vite preview`)   |
+| `npm run lint`  | Checks the code with ESLint                 |
 
-## Структура
+## Project structure
 
-Сайт і сервер живуть в одному репозиторії, кожен зі своїми залежностями.
+The site and the server live in one repository, each with its own dependencies.
 
 ```
-client/           # сайт (React)
-server/           # сервер (NestJS), ще не створений
+client/           # site (React)
+server/           # server (NestJS), not created yet
 ```
 
-Усередині `client/`:
+Inside `client/`:
 
 ```
 src/
 ├── components/   # Header, Sidebar, Breadcrumbs, PromoSlider, Price, ProductImage
-├── context/      # ProductsContext (товари), CartContext (кошик)
+├── context/      # ProductsContext (products), CartContext (cart)
 ├── pages/        # Home, Catalog, ProductDetails, Cart, Admin, Login
 ├── ProductCard.jsx
-├── products.js   # початкові дані товарів
-└── utils.js      # ціна зі знижкою, посилання на каталог
-public/img/       # заглушка для товарів без фото
+├── products.js   # initial product data
+└── utils.js      # discounted price, catalog links, phone validation
+public/img/       # placeholder for products without a photo
+vercel.json       # serves index.html for all routes
 ```
 
-## Нотатки
+## Deployment
 
-Дані (товари та кошик) зберігаються в `localStorage` браузера, бекенду немає. Сторінка входу поки що демонстраційна.
+The site is hosted on Vercel with `client` as the root directory. Every merge into `main` updates the live site, and every pull request gets its own preview.
+
+## Notes
+
+There is no backend yet: products, cart and orders are stored in the browser's `localStorage`, so every visitor sees only their own data. The sign-in page is a demo for now.
