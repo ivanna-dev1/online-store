@@ -6,7 +6,11 @@ export const catalogLink = (group, category) => {
   return query ? `/catalog?${query}` : "/catalog";
 };
 
-export const getFinalPrice = (product) =>
+// Український номер: 0XXXXXXXXX або +380XXXXXXXXX, дозволені пробіли, дужки й дефіси
+export const isValidPhone = (phone) =>
+  /^(\+?38)?0\d{9}$/.test(phone.replace(/[\s()-]/g, ""));
+
+export const getFinalPrice =(product) =>
   product.onSale && product.discount
     ? Math.round(product.price * (1 - product.discount / 100))
     : product.price;

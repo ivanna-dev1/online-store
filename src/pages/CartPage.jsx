@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { useCart } from "../context/CartContext";
 import { ProductImage } from "../components/ProductImage";
 import { Price } from "../components/Price";
-import { getFinalPrice } from "../utils";
+import { getFinalPrice, isValidPhone } from "../utils";
 
 const DELIVERY_METHODS = {
   nova: { label: "Нова пошта (відділення)", price: 60 },
@@ -30,6 +30,9 @@ const emptyForm = {
   payment: "cash",
   comment: "",
 };
+
+const PHONE_ERROR =
+  "Введіть український номер, наприклад +380501234567 або 0501234567";
 
 const Field = ({ label, children }) => (
   <label className="flex flex-col gap-1 text-sm font-medium text-gray-700">
@@ -240,8 +243,12 @@ export default function CartPage() {
                   value={form.phone}
                   onChange={handleChange}
                   required
-                  pattern="\+?[0-9\s()\-]{10,15}"
-                  title="Введіть номер телефону, наприклад +380501234567"
+                  // ref, а не onChange: після повернення з кошика поле створюється заново
+                  ref={(input) =>
+                    input?.setCustomValidity(
+                      isValidPhone(form.phone) ? "" : PHONE_ERROR,
+                    )
+                  }
                   autoComplete="tel"
                 />
               </Field>
