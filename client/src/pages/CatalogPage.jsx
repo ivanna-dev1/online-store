@@ -83,6 +83,7 @@ export default function CatalogPage() {
       <h1 className="text-3xl font-bold text-pink-900 underline">
         FreshStore!
       </h1>
+      <p className="text-pink-700 font-semibold">фермерські продукти</p>
       <form
         onSubmit={handleSearch}
         className="m-3 flex gap-2 w-full md:w-1/2 lg:w-1/3"

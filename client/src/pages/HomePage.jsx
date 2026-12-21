@@ -20,12 +20,16 @@ export default function HomePage() {
     <div className="flex">
       {/* СЕКЦІЯ 1: Привітання та Слайдери */}
       <div className="flex flex-col items-center sm:p-10 sm:m-5 mx-auto p-2 m-1 bg-white rounded-3xl shadow-sm border flex-1 min-w-0 border-pink-100">
-        <h1 className="sm:text-4xl text-2xl font-extrabold text-pink-900 mb-6 text-center">
+        <h1 className="sm:text-4xl text-2xl font-extrabold text-pink-900 text-center">
           Вітаємо у FreshStore! 🍎🥦
         </h1>
+        <p className="text-pink-700 font-semibold mt-1 mb-6">
+          фермерські продукти
+        </p>
         <p className="text-gray-600 text-lg mt-8 mb-4 max-w-2xl text-center leading-relaxed font-medium">
-          Ми пропонуємо тільки найсвіжіші овочі, фрукти та фермерські продукти з
-          доставкою до ваших дверей. Гортайте нижче, щоб побачити наші акції!
+          Свіжі овочі та фрукти, молочне від фермерів, м’ясо, випічка й домашні
+          заготовки з доставкою до ваших дверей. Гортайте нижче, щоб побачити
+          наші акції!
         </p>
         <div className="max-w-230 w-full sm:h-75 h-auto rounded-2xl flex items-center justify-center border border-pink-200 shadow-inner group transition-all">
           <PromoSlider title="Гарячі пропозиції" productList={saleProducts} />
