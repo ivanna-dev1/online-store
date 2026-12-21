@@ -7,7 +7,8 @@ export const ProductImage = ({ src, alt, className }) => (
     alt={alt}
     loading="lazy"
     onError={(e) => {
-      if (!e.currentTarget.src.endsWith(PLACEHOLDER_IMAGE)) {
+      // getAttribute, not .src: the browser resolves relative paths into a full URL
+      if (e.currentTarget.getAttribute("src") !== PLACEHOLDER_IMAGE) {
         e.currentTarget.src = PLACEHOLDER_IMAGE;
       }
     }}

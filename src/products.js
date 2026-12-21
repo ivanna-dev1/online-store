@@ -309,7 +309,7 @@ const products = [
     isNew: true,
     inStock: true,
     image:
-      "https://standardoil.com.ua/image/cache/catalog/smazki-folder/0/uploads-n6-73a54bb4852011ee8a1d00155d006309_7a4219a8852011ee8a1d00155d006309-1000x1000.png",
+      "/img/mainimg.png",
     description: "Молода картопля",
     fullDescription: `Сезонна молода картопля з ніжною шкіркою та делікатним смаком.
 
@@ -396,7 +396,7 @@ const products = [
     isNew: false,
     inStock: true,
     image:
-      "https://standardoil.com.ua/image/cache/catalog/smazki-folder/0/uploads-n6-73a54bb4852011ee8a1d00155d006309_7a4219a8852011ee8a1d00155d006309-1000x1000.png",
+      "/img/mainimg.png",
     description: "Пастеризоване молоко 2,5%",
     fullDescription: `Натуральне коров’яче молоко середньої жирності.
 
@@ -413,7 +413,7 @@ const products = [
     isNew: true,
     inStock: true,
     image:
-      "https://standardoil.com.ua/image/cache/catalog/smazki-folder/0/uploads-n6-73a54bb4852011ee8a1d00155d006309_7a4219a8852011ee8a1d00155d006309-1000x1000.png",
+      "/img/mainimg.png",
     description: "Твердий сир Гауда",
     fullDescription: `Твердий сир із ніжним вершковим смаком та еластичною текстурою.
 
@@ -430,7 +430,7 @@ const products = [
     isNew: false,
     inStock: false,
     image:
-      "https://standardoil.com.ua/image/cache/catalog/smazki-folder/0/uploads-n6-73a54bb4852011ee8a1d00155d006309_7a4219a8852011ee8a1d00155d006309-1000x1000.png",
+      "/img/mainimg.png",
     description: "Курячі яйця С1",
     fullDescription: `Свіжі курячі яйця категорії С1.
 
@@ -447,7 +447,7 @@ const products = [
     isNew: false,
     inStock: true,
     image:
-      "https://standardoil.com.ua/image/cache/catalog/smazki-folder/0/uploads-n6-73a54bb4852011ee8a1d00155d006309_7a4219a8852011ee8a1d00155d006309-1000x1000.png",
+      "/img/mainimg.png",
     description: "Класичний кефір 1%",
     fullDescription: `Кефір із ніжним кисломолочним смаком та легкою текстурою.
 
@@ -516,7 +516,7 @@ const products = [
     discount: 0,
     isNew: false,
     inStock: true,
-    image: "./img/mainimg.png",
+    image: "/img/mainimg.png",
     description: "Охолоджене куряче філе",
     fullDescription: `Ніжне куряче філе з високим вмістом білка.
 
@@ -532,7 +532,7 @@ const products = [
     discount: 0,
     isNew: false,
     inStock: true,
-    image: "./img/mainimg.png",
+    image: "/img/mainimg.png",
     description: "Слабосолений лосось",
     fullDescription: `Філе лосося зі слабким солінням.
 
@@ -582,7 +582,7 @@ const products = [
     discount: 0,
     isNew: false,
     inStock: true,
-    image: "./img/mainimg.png",
+    image: "/img/mainimg.png",
     description: "Паста Penne",
     fullDescription: `Макарони з твердих сортів пшениці.
 
@@ -598,7 +598,7 @@ const products = [
     discount: 0,
     isNew: false,
     inStock: true,
-    image: "./img/mainimg.png",
+    image: "/img/mainimg.png",
     description: "Оливкова олія Extra Virgin",
     fullDescription: `Оливкова олія першого холодного віджиму.
 
@@ -614,7 +614,7 @@ const products = [
     discount: 0,
     isNew: true,
     inStock: true,
-    image: "./img/mainimg.png",
+    image: "/img/mainimg.png",
     description: "Натуральний акацієвий мед",
     fullDescription: `Світлий мед із ніжним квітковим ароматом.
 
@@ -630,7 +630,7 @@ const products = [
     discount: 0,
     isNew: false,
     inStock: true,
-    image: "./img/mainimg.png",
+    image: "/img/mainimg.png",
     description: "Майонез Провансаль",
     fullDescription: `Класичний майонез із густою текстурою та ніжним смаком.
 
@@ -646,7 +646,7 @@ const products = [
     discount: 0,
     isNew: false,
     inStock: false,
-    image: "./img/mainimg.png",
+    image: "/img/mainimg.png",
     description: "Фруктовий нектар",
     fullDescription: `Нектар із суміші екзотичних фруктів.
 
@@ -730,7 +730,7 @@ const products = [
     discount: 0,
     isNew: false,
     inStock: true,
-    image: "./img/mainimg.png",
+    image: "/img/mainimg.png",
     description: "Питна негазована вода",
     fullDescription: `Чиста негазована питна вода.
 
@@ -746,7 +746,7 @@ const products = [
     discount: 0,
     isNew: false,
     inStock: true,
-    image: "./img/mainimg.png",
+    image: "/img/mainimg.png",
     description: "Листовий зелений чай",
     fullDescription: `Натуральний зелений чай із легким трав’янистим ароматом.
 
@@ -813,7 +813,7 @@ const products = [
     discount: 0,
     isNew: false,
     inStock: true,
-    image: "./img/mainimg.png",
+    image: "/img/mainimg.png",
     description: "Світле фільтроване пиво",
     fullDescription: `Світле пиво з легкою гірчинкою та освіжаючим смаком.`,
   },
@@ -861,7 +861,7 @@ const products = [
     discount: 0,
     isNew: false,
     inStock: false,
-    image: "./img/mainimg.png",
+    image: "/img/mainimg.png",
     description: "Темний шоколад 70%",
     fullDescription: `Шоколад із високим вмістом какао та насиченим смаком.`,
   },
@@ -875,7 +875,7 @@ const products = [
     discount: 0,
     isNew: false,
     inStock: true,
-    image: "./img/mainimg.png",
+    image: "/img/mainimg.png",
     description: "Асорті шоколадних цукерок",
     fullDescription: `Набір шоколадних цукерок із різними начинками.`,
   },
@@ -891,7 +891,7 @@ const products = [
     discount: 0,
     isNew: true,
     inStock: true,
-    image: "./img/mainimg.png",
+    image: "/img/mainimg.png",
     description: "Цільнозерновий хліб",
     fullDescription: `Ароматний хліб із цільнозернового борошна.`,
   },
@@ -905,7 +905,7 @@ const products = [
     discount: 0,
     isNew: false,
     inStock: true,
-    image: "./img/mainimg.png",
+    image: "/img/mainimg.png",
     description: "Білий пшеничний хліб",
     fullDescription: `М’який пшеничний хліб із ніжною текстурою.`,
   },
@@ -919,7 +919,7 @@ const products = [
     discount: 0,
     isNew: false,
     inStock: true,
-    image: "./img/mainimg.png",
+    image: "/img/mainimg.png",
     description: "Булочка з маком",
     fullDescription: `Здобна булочка з маком, м’яка та ароматна.`,
   },
@@ -933,7 +933,7 @@ const products = [
     discount: 0,
     isNew: true,
     inStock: true,
-    image: "./img/mainimg.png",
+    image: "/img/mainimg.png",
     description: "Цільнозерновий хліб",
     fullDescription: `Ароматний хліб із цільнозернового борошна.`,
   },
@@ -947,7 +947,7 @@ const products = [
     discount: 0,
     isNew: false,
     inStock: true,
-    image: "./img/mainimg.png",
+    image: "/img/mainimg.png",
     description: "Білий пшеничний хліб",
     fullDescription: `М’який пшеничний хліб із ніжною текстурою.`,
   },
@@ -961,7 +961,7 @@ const products = [
     discount: 0,
     isNew: false,
     inStock: true,
-    image: "./img/mainimg.png",
+    image: "/img/mainimg.png",
     description: "Булочка з маком",
     fullDescription: `Здобна булочка з маком, м’яка та ароматна.`,
   },
