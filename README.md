@@ -24,16 +24,18 @@
 
 ## Запуск
 
-Потрібен [Node.js](https://nodejs.org/) 18 або новіший.
+Потрібен [Node.js](https://nodejs.org/) 20.19+ або 22.12+.
 
 ```bash
 git clone https://github.com/ivanna-dev1/online-store.git
-cd online-store
+cd online-store/client
 npm install
 npm run dev
 ```
 
 Після цього відкрийте адресу, яку покаже Vite (зазвичай `http://localhost:5173`).
+
+Команди виконуються в папці `client/`.
 
 | Команда           | Що робить                         |
 | ----------------- | --------------------------------- |
@@ -43,6 +45,15 @@ npm run dev
 | `npm run lint`    | Перевіряє код ESLint              |
 
 ## Структура
+
+Сайт і сервер живуть в одному репозиторії, кожен зі своїми залежностями.
+
+```
+client/           # сайт (React)
+server/           # сервер (NestJS), ще не створений
+```
+
+Усередині `client/`:
 
 ```
 src/
