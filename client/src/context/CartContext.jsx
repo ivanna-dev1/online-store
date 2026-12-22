@@ -7,14 +7,14 @@ export const CartProvider = ({ children }) => {
   const { allProducts } = useContext(ProductsContext);
   const [cart, setCart] = useState(() => {
     try {
-      const savedCart = JSON.parse(localStorage.getItem("cart"));
+      const savedCart = JSON.parse(localStorage.getItem("cart_v2"));
       return Array.isArray(savedCart) ? savedCart : [];
     } catch {
       return [];
     }
   });
   useEffect(() => {
-    localStorage.setItem("cart", JSON.stringify(cart));
+    localStorage.setItem("cart_v2", JSON.stringify(cart));
   }, [cart]);
 
   const isAvailable = (productId) =>

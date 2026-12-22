@@ -6,7 +6,7 @@ export default function LoginPage() {
       id="login-page"
       className="flex flex-col items-center justify-start p-10 bg-white rounded-3xl shadow-sm m-4 border border-pink-100 h-screen"
     >
-      <h1 className="text-3xl font-bold text-pink-900 mb-8">Вхід в систему</h1>
+      <h1 className="text-3xl font-bold text-pink-900 mb-8">Вхід у систему</h1>
       <p className="text-gray-600 text-lg mt-8 mb-4 max-w-2xl text-center leading-relaxed font-medium">
         Виберіть свою роль для продовження:
       </p>
