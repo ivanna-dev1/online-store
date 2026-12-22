@@ -8,7 +8,7 @@ export default function ProductsProvider({ children }) {
   const [allProducts, setAllProducts] = useState(() => {
     try {
       const saveProducts = JSON.parse(
-        localStorage.getItem("online_store_products_v2"),
+        localStorage.getItem("online_store_products_v7"),
       );
       return Array.isArray(saveProducts) ? saveProducts : products;
     } catch {
@@ -18,7 +18,7 @@ export default function ProductsProvider({ children }) {
 
   useEffect(() => {
     localStorage.setItem(
-      "online_store_products_v2",
+      "online_store_products_v7",
       JSON.stringify(allProducts),
     );
   }, [allProducts]);

@@ -10,11 +10,11 @@ const products = [
     discount: 0,
     isNew: true,
     inStock: true,
-    image: "/img/products/apple.webp",
-    description: "Свіже соковите яблуко",
-    fullDescription: `Стигле червоне яблуко з хрусткою соковитою м’якоттю та природною солодкістю.
+    image: "/img/products/apple-red-pile.webp",
+    description: "Хрустке й соковите, 1кг",
+    fullDescription: `Стигле яблуко з хрусткою м’якоттю та природною солодкістю.
 
-Має приємний фруктовий аромат і освіжаючий смак. Підходить для перекусу, фруктових салатів, випічки або приготування десертів.`,
+Смачне свіжим, у салатах, випічці й десертах.`,
   },
   {
     id: 2,
@@ -27,10 +27,10 @@ const products = [
     isNew: true,
     inStock: true,
     image: "/img/products/banana.webp",
-    description: "Стиглий солодкий банан",
-    fullDescription: `Стиглий банан із ніжною кремовою текстурою та природною солодкістю.
+    description: "Стиглий і солодкий, 1кг",
+    fullDescription: `Банан із ніжною кремовою м’якоттю, джерело калію.
 
-Є природним джерелом калію та швидкої енергії. Ідеально підходить для сніданків, смузі, десертів або швидкого перекусу.`,
+Для сніданку, смузі, десертів чи швидкого перекусу.`,
   },
   {
     id: 3,
@@ -42,11 +42,11 @@ const products = [
     discount: 0,
     isNew: false,
     inStock: true,
-    image: "/img/products/orange.webp",
-    description: "Соковитий апельсин",
-    fullDescription: `Стиглий апельсин із яскравим цитрусовим ароматом та соковитою м’якоттю.
+    image: "/img/products/orange-slices.webp",
+    description: "Соковитий, з яскравим ароматом, 1кг",
+    fullDescription: `Апельсин із кисло-солодкою м’якоттю та вітаміном C.
 
-Має освіжаючий кисло-солодкий смак і природний вміст вітаміну C. Підходить для соків, десертів або перекусу.`,
+Для свіжого соку, десертів і перекусу.`,
   },
   {
     id: 4,
@@ -59,10 +59,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/lemon.webp",
-    description: "Ароматний свіжий лимон",
-    fullDescription: `Соковитий лимон із виразним цитрусовим ароматом та освіжаючою кислинкою.
+    description: "Ароматний, із тонкою кислинкою, 1кг",
+    fullDescription: `Соковитий лимон із виразним цитрусовим ароматом.
 
-Ідеально підходить для чаю, лимонадів, соусів, маринадів та приготування десертів.`,
+Для чаю, лимонаду, соусів, маринадів і випічки.`,
   },
   {
     id: 5,
@@ -75,10 +75,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/banana-organic.webp",
-    description: "Органічний стиглий банан",
-    fullDescription: `Органічні банани, вирощені без використання синтетичних добрив.
+    description: "Вирощений без синтетичних добрив, 1кг",
+    fullDescription: `Органічний банан із ніжною м’якоттю та природною солодкістю.
 
-Мають ніжну кремовою текстуру та природну солодкість. Підходять для здорових перекусів, смузі та десертів.`,
+Для здорового перекусу, смузі й десертів.`,
   },
   {
     id: 6,
@@ -91,10 +91,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/banana-mini.webp",
-    description: "Солодкий міні банан",
-    fullDescription: `Міні банани з насиченим фруктовим ароматом та ніжною текстурою.
+    description: "Маленький і дуже солодкий, 1кг",
+    fullDescription: `Міні-банани з насиченим ароматом і ніжною м’якоттю.
 
-Зручний формат для перекусу. Підходять для десертів, фруктових салатів або дитячого меню.`,
+Зручні для перекусу, десертів і дитячого меню.`,
   },
   {
     id: 7,
@@ -107,10 +107,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/banana-red.webp",
-    description: "Стиглий червоний банан",
-    fullDescription: `Екзотичний червоний банан із ніжною кремовою текстурою.
+    description: "Екзотичний сорт із ягідними нотами, 1кг",
+    fullDescription: `Банан із червоною шкіркою, кремовою м’якоттю та насиченою солодкістю.
 
-Має більш насичений солодкий смак із легкими ягідними нотами. Підходить для десертів та смузі.`,
+Для десертів і смузі.`,
   },
   {
     id: 8,
@@ -123,10 +123,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/avocado.webp",
-    description: "Стиглий авокадо Хасс",
-    fullDescription: `Авокадо сорту Хасс із кремовою текстурою та ніжним горіховим смаком.
+    description: "Стиглий сорт Хасс, 1шт",
+    fullDescription: `Авокадо з кремовою м’якоттю та горіховим присмаком.
 
-Чудово підходить для тостів, салатів, соусів та приготування гуакамоле.`,
+Для тостів, салатів, соусів і гуакамоле.`,
   },
   {
     id: 9,
@@ -139,10 +139,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/kiwi.webp",
-    description: "Стиглий соковитий ківі",
-    fullDescription: `Ківі з освіжаючим кисло-солодким смаком та ароматною м’якоттю.
+    description: "Кисло-солодкий і соковитий, 1кг",
+    fullDescription: `Ківі з ароматною м’якоттю та природним вітаміном C.
 
-Містить природний вітамін C. Підходить для десертів, смузі та фруктових салатів.`,
+Для десертів, смузі та фруктових салатів.`,
   },
   {
     id: 10,
@@ -155,10 +155,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/peach.webp",
-    description: "Соковитий персик, ціна за 1 кг",
-    fullDescription: `Ароматний персик із ніжною бархатистою шкіркою та солодкою м’якоттю.
+    description: "Соковитий, з оксамитовою шкіркою, 1кг",
+    fullDescription: `Ароматний персик із солодкою ніжною м’якоттю.
 
-Смачний свіжим, у компотах, десертах і домашньому варенні.`,
+Смачний свіжим, у компотах, десертах і варенні.`,
   },
   {
     id: 11,
@@ -171,10 +171,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/nectarine.webp",
-    description: "Гладенький солодкий нектарин, 1 кг",
-    fullDescription: `Нектарин із гладкою шкіркою та соковитою, трохи пружною м’якоттю.
+    description: "Гладенький і солодкий, 1кг",
+    fullDescription: `Нектарин із гладкою шкіркою та соковитою пружною м’якоттю.
 
-Підходить для перекусу, фруктових салатів і випічки.`,
+Для перекусу, фруктових салатів і випічки.`,
   },
   {
     id: 12,
@@ -187,10 +187,10 @@ const products = [
     isNew: true,
     inStock: true,
     image: "/img/products/apricot.webp",
-    description: "Стиглий абрикос, 1 кг",
-    fullDescription: `Сонячний абрикос із медовим смаком і ніжною м’якоттю.
+    description: "Сонячний, із медовим смаком, 1кг",
+    fullDescription: `Стиглий абрикос із ніжною м’якоттю.
 
-Добрий свіжим, для компотів, варення та пирогів.`,
+Смачний свіжим, для компотів, варення та пирогів.`,
   },
   {
     id: 13,
@@ -203,10 +203,10 @@ const products = [
     isNew: false,
     inStock: false,
     image: "/img/products/plum.webp",
-    description: "Синя слива, 1 кг",
-    fullDescription: `Соковита слива з кисло-солодким смаком і густим ароматом.
+    description: "Синя, кисло-солодка, 1кг",
+    fullDescription: `Соковита слива з густим ароматом.
 
-Підходить для пирогів, варення, компотів і сушіння.`,
+Для пирогів, варення, компотів і сушіння.`,
   },
   {
     id: 14,
@@ -219,10 +219,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/mandarin.webp",
-    description: "Солодкий мандарин, 1 кг",
-    fullDescription: `Мандарин із тонкою шкіркою, що легко чиститься, і соковитими часточками.
+    description: "Солодкий, легко чиститься, 1кг",
+    fullDescription: `Мандарин із тонкою шкіркою та соковитими часточками.
 
-Святковий аромат і запас вітаміну C на зиму.`,
+Святковий аромат і вітамін C узимку.`,
   },
   {
     id: 15,
@@ -235,10 +235,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/mango.webp",
-    description: "Стигле манго, 1 шт.",
-    fullDescription: `Манго з яскравою оранжевою м’якоттю та тропічним ароматом.
+    description: "Стигле, з тропічним ароматом, 1шт",
+    fullDescription: `Манго з яскравою оранжевою м’якоттю.
 
-Додайте до смузі, салатів, десертів або їжте свіжим.`,
+Для смузі, салатів, десертів або свіжим.`,
   },
   {
     id: 16,
@@ -251,10 +251,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/pomegranate.webp",
-    description: "Гранат із соковитими зернами, 1 кг",
-    fullDescription: `Великий гранат із рубіновими зернами та кисло-солодким смаком.
+    description: "Великий, із рубіновими зернами, 1кг",
+    fullDescription: `Гранат із соковитими зернами та кисло-солодким смаком.
 
-Зерна прикрасять салати й десерти, з них виходить чудовий сік.`,
+Прикрасить салати й десерти, підійде для соку.`,
   },
   {
     id: 17,
@@ -267,10 +267,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/grapes-white.webp",
-    description: "Солодкий білий виноград, 1 кг",
-    fullDescription: `Білий виноград із тонкою шкіркою та медовою солодкістю.
+    description: "Медовий, із тонкою шкіркою, 1кг",
+    fullDescription: `Білий виноград із соковитими солодкими ягодами.
 
-Смачний як перекус, до сиру та у фруктових тарілках.`,
+Смачний як перекус, до сиру та на фруктовій тарілці.`,
   },
   {
     id: 18,
@@ -283,10 +283,10 @@ const products = [
     isNew: true,
     inStock: true,
     image: "/img/products/grapes-red.webp",
-    description: "Червоний виноград, 1 кг",
-    fullDescription: `Червоний виноград із щільними соковитими ягодами.
+    description: "Щільні соковиті ягоди, 1кг",
+    fullDescription: `Червоний виноград із насиченим солодким смаком.
 
-Чудово доповнює сирну тарілку, салати та десерти.`,
+Доповнить сирну тарілку, салати й десерти.`,
   },
   {
     id: 19,
@@ -299,10 +299,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/quince.webp",
-    description: "Ароматна айва, 1 кг",
-    fullDescription: `Тверда айва з яскравим ароматом і терпкуватим смаком.
+    description: "Ароматна, з терпкуватим смаком, 1кг",
+    fullDescription: `Тверда айва з яскравим ароматом.
 
-Найкраща запеченою, у варенні, джемі чи компоті.`,
+Найсмачніша запеченою, у варенні, джемі чи компоті.`,
   },
   {
     id: 20,
@@ -315,10 +315,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/fig.webp",
-    description: "Свіжий інжир, 1 кг",
-    fullDescription: `Ніжний інжир із солодкою м’якоттю та дрібним насінням.
+    description: "Свіжий, із солодкою м’якоттю, 1кг",
+    fullDescription: `Ніжний інжир із дрібним насінням.
 
-Смачний із сиром, медом, у салатах і десертах.`,
+Смачний із сиром і медом, у салатах та десертах.`,
   },
   {
     id: 21,
@@ -331,10 +331,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/papaya.webp",
-    description: "Стигла папая, 1 шт.",
-    fullDescription: `Папая з ніжною оранжевою м’якоттю та м’яким солодким смаком.
+    description: "Стигла, м’яка й солодка, 1шт",
+    fullDescription: `Папая з ніжною оранжевою м’якоттю.
 
-Додайте до сніданку, смузі чи фруктового салату.`,
+Для сніданку, смузі чи фруктового салату.`,
   },
   {
     id: 22,
@@ -347,8 +347,8 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/pear.webp",
-    description: "Соковита груша, 1 кг",
-    fullDescription: `Солодка груша з тонкою шкіркою та соковитою м’якоттю.
+    description: "Солодка, з тонкою шкіркою, 1кг",
+    fullDescription: `Груша з соковитою ніжною м’якоттю.
 
 Добра свіжою, запеченою або в пирогах.`,
   },
@@ -363,8 +363,8 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/pineapple.webp",
-    description: "Стиглий ананас, 1 шт.",
-    fullDescription: `Ананас із соковитою жовтою м’якоттю та тропічним ароматом.
+    description: "Стиглий, із тропічним ароматом, 1шт",
+    fullDescription: `Ананас із соковитою жовтою м’якоттю.
 
 Для фруктових салатів, десертів і святкового столу.`,
   },
@@ -379,10 +379,10 @@ const products = [
     isNew: true,
     inStock: true,
     image: "/img/products/lime.webp",
-    description: "Свіжий лайм, 1 кг",
-    fullDescription: `Лайм із тонкою шкіркою та яскравим кислим смаком.
+    description: "Свіжий, із яскравою кислинкою, 1кг",
+    fullDescription: `Лайм із тонкою шкіркою та виразним ароматом.
 
-Незамінний для напоїв, соусів, маринадів і десертів.`,
+Для напоїв, соусів, маринадів і десертів.`,
   },
   {
     id: 25,
@@ -395,10 +395,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/grapefruit.webp",
-    description: "Соковитий грейпфрут, 1 кг",
-    fullDescription: `Грейпфрут із рожевою м’якоттю та легкою гірчинкою.
+    description: "Рожевий, із легкою гірчинкою, 1кг",
+    fullDescription: `Соковитий грейпфрут з освіжним смаком.
 
-Освіжає на сніданок і смачний у салатах.`,
+Смачний на сніданок і в салатах.`,
   },
   {
     id: 26,
@@ -411,10 +411,10 @@ const products = [
     isNew: false,
     inStock: false,
     image: "/img/products/persimmon.webp",
-    description: "Солодка хурма, 1 кг",
+    description: "Солодка й дуже ніжна, 1кг",
     fullDescription: `Стигла хурма з ніжною, майже желейною м’якоттю.
 
-Смачна свіжою або як основа для смузі й десертів.`,
+Смачна свіжою, у смузі та десертах.`,
   },
   {
     id: 27,
@@ -427,10 +427,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/watermelon.webp",
-    description: "Стиглий кавун, ціна за 1 кг",
-    fullDescription: `Соковитий кавун із червоною солодкою м’якоттю.
+    description: "Червоний, солодкий і соковитий, 1кг",
+    fullDescription: `Стиглий кавун, головний смак літа.
 
-Головний смак літа: освіжає у спеку.`,
+Чудово освіжає в спеку.`,
   },
   {
     id: 28,
@@ -443,8 +443,8 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/melon.webp",
-    description: "Ароматна диня, 1 кг",
-    fullDescription: `Диня з медовою м’якоттю та яскравим ароматом.
+    description: "Медова, з яскравим ароматом, 1кг",
+    fullDescription: `Диня з солодкою соковитою м’якоттю.
 
 Смачна сама по собі та з в’яленим м’ясом.`,
   },
@@ -459,10 +459,10 @@ const products = [
     isNew: false,
     inStock: false,
     image: "/img/products/strawberry.webp",
-    description: "Свіжа солодка полуниця",
-    fullDescription: `Ароматна стигла полуниця з соковитою м’якоттю та природною солодкістю.
+    description: "Стигла й ароматна, 1кг",
+    fullDescription: `Полуниця з соковитою м’якоттю та природною солодкістю.
 
-Чудово підходить для десертів, смузі, випічки або фруктових салатів.`,
+Для десертів, смузі, випічки та салатів.`,
   },
   {
     id: 30,
@@ -475,10 +475,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/bilberry.webp",
-    description: "Свіжа лісова чорниця",
-    fullDescription: `Чорниця з насиченим ягідним смаком та глибоким кольором.
+    description: "Лісова, з насиченим смаком, 500г",
+    fullDescription: `Чорниця з глибоким кольором і природними антиоксидантами.
 
-Містить природні антиоксиданти. Підходить для десертів, каш, смузі та випічки.`,
+Для каш, смузі, десертів та випічки.`,
   },
   {
     id: 31,
@@ -491,8 +491,8 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/redcurrant.webp",
-    description: "Червоні порічки, 500 г",
-    fullDescription: `Яскраві порічки з освіжаючим кислуватим смаком.
+    description: "Яскраві, з приємною кислинкою, 500г",
+    fullDescription: `Свіжі червоні порічки з освіжним смаком.
 
 Для компотів, желе, соусів і прикраси десертів.`,
   },
@@ -507,8 +507,8 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/sour-cherry.webp",
-    description: "Свіжа вишня, 1 кг",
-    fullDescription: `Вишня з насиченим кисло-солодким смаком.
+    description: "Кисло-солодка, 1кг",
+    fullDescription: `Свіжа вишня з насиченим смаком.
 
 Ідеальна для вареників, пирогів і варення.`,
   },
@@ -523,10 +523,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/sweet-cherry.webp",
-    description: "Солодка черешня, 1 кг",
-    fullDescription: `Темна черешня з щільною соковитою м’якоттю.
+    description: "Темна, солодка й соковита, 1кг",
+    fullDescription: `Черешня з щільною м’якоттю.
 
-Смачна свіжою і в літніх десертах.`,
+Смачна свіжою та в літніх десертах.`,
   },
   {
     id: 34,
@@ -539,8 +539,8 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/raspberry.webp",
-    description: "Свіжа малина, 250 г",
-    fullDescription: `Ніжна ароматна малина просто з куща.
+    description: "Ніжна й ароматна, 250г",
+    fullDescription: `Малина, зібрана стиглою просто з куща.
 
 Для сніданків, десертів і варення.`,
   },
@@ -555,10 +555,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/blackcurrant.webp",
-    description: "Чорна смородина, 500 г",
-    fullDescription: `Ароматна чорна смородина з багатим смаком.
+    description: "Багата на вітамін C, 500г",
+    fullDescription: `Ароматна чорна смородина з насиченим смаком.
 
-Багата на вітамін C. Добра для варення, компотів і чаю.`,
+Для варення, компотів і чаю.`,
   },
   {
     id: 36,
@@ -571,10 +571,10 @@ const products = [
     isNew: true,
     inStock: true,
     image: "/img/products/gooseberry.webp",
-    description: "Аґрус, 500 г",
-    fullDescription: `Аґрус із кисло-солодким смаком і хрусткою шкіркою.
+    description: "Кисло-солодкий і хрусткий, 500г",
+    fullDescription: `Аґрус із пружною шкіркою та соковитою серединою.
 
-Підходить для варення, соусів і компотів.`,
+Для варення, соусів і компотів.`,
   },
   {
     id: 37,
@@ -587,10 +587,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/blackberry.webp",
-    description: "Стигла ожина, 250 г",
-    fullDescription: `Соковита ожина з глибоким ягідним смаком.
+    description: "Стигла, з глибоким смаком, 250г",
+    fullDescription: `Соковита ожина з ягідним ароматом.
 
-Додайте до йогурту, вівсянки чи пирогів.`,
+Додайте до йогурту, вівсянки чи пирога.`,
   },
   {
     id: 38,
@@ -603,8 +603,8 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/blueberry.webp",
-    description: "Лохина, 250 г",
-    fullDescription: `Великі ягоди лохини з м’яким солодким смаком.
+    description: "Великі солодкі ягоди, 250г",
+    fullDescription: `Лохина з м’яким смаком.
 
 Смачна свіжою, у смузі, кашах і випічці.`,
   },
@@ -619,10 +619,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/cucumber.webp",
-    description: "Свіжий ґрунтовий огірок",
-    fullDescription: `Хрусткий ґрунтовий огірок із соковитою м’якоттю та свіжим овочевим ароматом.
+    description: "Хрусткий, вирощений у ґрунті, 1кг",
+    fullDescription: `Огірок із соковитою м’якоттю та свіжим ароматом.
 
-Має легкий освіжаючий смак. Підходить для салатів, холодних закусок та приготування літніх страв.`,
+Для салатів, закусок і літніх страв.`,
   },
   {
     id: 40,
@@ -635,10 +635,10 @@ const products = [
     isNew: true,
     inStock: true,
     image: "/img/products/tomato.webp",
-    description: "Соковитий стиглий помідор",
-    fullDescription: `Стиглий помідор із м’ясистою соковитою м’якоттю та насиченим ароматом.
+    description: "М’ясистий і соковитий, 1кг",
+    fullDescription: `Стиглий помідор із насиченим солодко-кислим смаком.
 
-Має приємний солодко-кислий смак. Чудово підходить для салатів, соусів, пасти або гарячих страв.`,
+Для салатів, соусів і гарячих страв.`,
   },
   {
     id: 41,
@@ -651,10 +651,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/cucumber-long.webp",
-    description: "Довгий салатний огірок",
-    fullDescription: `Довгий салатний огірок із ніжною шкіркою та соковитою м’якоттю.
+    description: "Салатний, із ніжною шкіркою, 1кг",
+    fullDescription: `Довгий огірок із соковитою хрусткою м’якоттю.
 
-Має легкий свіжий смак та приємну хрусткість. Підходить для салатів, сендвічів і холодних закусок.`,
+Для салатів, сендвічів і холодних закусок.`,
   },
   {
     id: 42,
@@ -667,10 +667,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/cucumber-greenhouse.webp",
-    description: "Ніжний тепличний огірок",
-    fullDescription: `Тепличний огірок із тонкою шкіркою та соковитою м’якоттю.
+    description: "Тепличний, ніжний на смак, 1кг",
+    fullDescription: `Огірок із тонкою шкіркою та соковитою м’якоттю.
 
-Має делікатний смак і приємний аромат. Ідеально підходить для салатів, канапок і холодних закусок.`,
+Для салатів, канапок і холодних закусок.`,
   },
   {
     id: 43,
@@ -683,10 +683,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/cherry-tomatoes.webp",
-    description: "Солодкі томати чері",
-    fullDescription: `Стиглі томати чері з яскравим ароматом та соковитою м’якоттю.
+    description: "Маленькі та солодкі, 500г",
+    fullDescription: `Стиглі чері з яскравим ароматом.
 
-Мають ніжний солодкуватий смак. Ідеально підходять для салатів, закусок та прикрашання страв.`,
+Для салатів, закусок і прикраси страв.`,
   },
   {
     id: 44,
@@ -699,10 +699,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/broccoli.webp",
-    description: "Свіжа зелена броколі",
-    fullDescription: `Броколі зі щільними суцвіттями та ніжним овочевим смаком.
+    description: "Щільні зелені суцвіття, 1кг",
+    fullDescription: `Свіжа броколі з ніжним овочевим смаком.
 
-Підходить для варіння, тушкування, запікання або приготування гарнірів.`,
+Для варіння, тушкування, запікання та гарнірів.`,
   },
   {
     id: 45,
@@ -715,10 +715,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/carrot.webp",
-    description: "Свіжа хрустка морква",
+    description: "Хрустка й солодка, 1кг",
     fullDescription: `Морква з соковитою м’якоттю та природною солодкістю.
 
-Підходить для супів, салатів, соків або приготування гарнірів.`,
+Для супів, салатів, соків і гарнірів.`,
   },
   {
     id: 46,
@@ -731,10 +731,10 @@ const products = [
     isNew: true,
     inStock: true,
     image: "/img/products/potato.webp",
-    description: "Молода картопля",
-    fullDescription: `Сезонна молода картопля з ніжною шкіркою та делікатним смаком.
+    description: "Сезонна, з тонкою шкіркою, 1кг",
+    fullDescription: `Молода картопля з делікатним смаком.
 
-Ідеально підходить для варіння, запікання або приготування гарнірів.`,
+Для варіння, запікання та гарнірів.`,
   },
   {
     id: 47,
@@ -747,10 +747,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/onion.webp",
-    description: "Цибуля ріпчаста, 1 кг",
-    fullDescription: `Ріпчаста цибуля з насиченим смаком.
+    description: "Ріпчаста, з насиченим смаком, 1кг",
+    fullDescription: `Цибуля, без якої не обійтися на кухні.
 
-Основа для супів, засмажок, салатів і маринадів.`,
+Для супів, засмажок, салатів і маринадів.`,
   },
   {
     id: 48,
@@ -763,10 +763,10 @@ const products = [
     isNew: true,
     inStock: true,
     image: "/img/products/red-onion.webp",
-    description: "Червона цибуля, 1 кг",
-    fullDescription: `Червона цибуля з м’яким солодкуватим смаком.
+    description: "М’яка й солодкувата, 1кг",
+    fullDescription: `Червона цибуля без зайвої гостроти.
 
-Найкраща свіжою в салатах і для маринування.`,
+Найкраща свіжою в салатах і маринованою.`,
   },
   {
     id: 49,
@@ -779,10 +779,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/garlic.webp",
-    description: "Український часник, 1 кг",
-    fullDescription: `Ароматний часник із пекучим смаком.
+    description: "Український, пекучий і ароматний, 1кг",
+    fullDescription: `Часник із насиченим смаком.
 
-Незамінний для заправок, маринадів, консервації та м’ясних страв.`,
+Для заправок, маринадів, консервації та м’ясних страв.`,
   },
   {
     id: 50,
@@ -795,8 +795,8 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/beetroot.webp",
-    description: "Столовий буряк, 1 кг",
-    fullDescription: `Темно-червоний буряк із солодким смаком.
+    description: "Столовий, темний і солодкий, 1кг",
+    fullDescription: `Буряк із щільною темно-червоною м’якоттю.
 
 Для борщу, вінегрету, салатів і запікання.`,
   },
@@ -811,8 +811,8 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/cabbage.webp",
-    description: "Білокачанна капуста, 1 кг",
-    fullDescription: `Щільна соковита капуста.
+    description: "Щільна й соковита, 1кг",
+    fullDescription: `Свіжа білокачанна капуста з хрустким листям.
 
 Для борщу, голубців, салатів і квашення.`,
   },
@@ -827,8 +827,8 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/red-cabbage.webp",
-    description: "Червонокачанна капуста, 1 кг",
-    fullDescription: `Капуста з яскравим фіолетовим листям і пікантним смаком.
+    description: "Фіолетова, з пікантним смаком, 1кг",
+    fullDescription: `Капуста з яскравим щільним листям.
 
 Додасть кольору салатам і гарнірам.`,
   },
@@ -843,10 +843,10 @@ const products = [
     isNew: false,
     inStock: false,
     image: "/img/products/cauliflower.webp",
-    description: "Цвітна капуста, 1 кг",
-    fullDescription: `Ніжна цвітна капуста зі щільними суцвіттями.
+    description: "Ніжна, зі щільними суцвіттями, 1кг",
+    fullDescription: `Свіжа цвітна капуста з м’яким смаком.
 
-Смачна запеченою, у супах, рагу та в клярі.`,
+Для запікання, супів, рагу та кляру.`,
   },
   {
     id: 54,
@@ -859,8 +859,8 @@ const products = [
     isNew: true,
     inStock: true,
     image: "/img/products/napa-cabbage.webp",
-    description: "Пекінська капуста, 1 кг",
-    fullDescription: `Капуста з тонким хрустким листям і м’яким смаком.
+    description: "Тонке хрустке листя, 1кг",
+    fullDescription: `Пекінська капуста з м’яким смаком.
 
 Для салатів, рагу та домашньої кімчі.`,
   },
@@ -875,10 +875,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/brussels-sprouts.webp",
-    description: "Брюссельська капуста, 500 г",
-    fullDescription: `Маленькі щільні качанчики з горіховим присмаком.
+    description: "Маленькі щільні качанчики, 500г",
+    fullDescription: `Капуста з легким горіховим присмаком.
 
-Найкраща запеченою або обсмаженою з часником.`,
+Найсмачніша запеченою або обсмаженою з часником.`,
   },
   {
     id: 56,
@@ -891,8 +891,8 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/zucchini.webp",
-    description: "Молодий кабачок, 1 кг",
-    fullDescription: `Молодий кабачок із ніжною шкіркою.
+    description: "Молодий, із ніжною шкіркою, 1кг",
+    fullDescription: `Свіжий кабачок із ніжною м’якоттю.
 
 Для оладок, рагу, гриля та ікри.`,
   },
@@ -907,10 +907,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/eggplant.webp",
-    description: "Баклажан, 1 кг",
-    fullDescription: `Глянцевий баклажан із щільною м’якоттю.
+    description: "Глянцевий і щільний, 1кг",
+    fullDescription: `Свіжий баклажан із пружною м’якоттю.
 
-Підходить для запікання, рагу та закусок.`,
+Для запікання, рагу та закусок.`,
   },
   {
     id: 58,
@@ -923,8 +923,8 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/bell-pepper.webp",
-    description: "Солодкий перець, 1 кг",
-    fullDescription: `Соковитий болгарський перець із товстими стінками.
+    description: "Солодкий, із товстими стінками, 1кг",
+    fullDescription: `Соковитий болгарський перець.
 
 Для салатів, фарширування, лечо та гриля.`,
   },
@@ -939,10 +939,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/chili-pepper.webp",
-    description: "Гострий перець чилі, 100 г",
-    fullDescription: `Яскравий перець чилі з пекучим смаком.
+    description: "Яскравий і пекучий, 100г",
+    fullDescription: `Свіжий гострий перець.
 
-Додасть гостроти соусам, маринадам і стравам.`,
+Додасть гостроти соусам, маринадам і гарячим стравам.`,
   },
   {
     id: 60,
@@ -955,10 +955,10 @@ const products = [
     isNew: true,
     inStock: true,
     image: "/img/products/pumpkin.webp",
-    description: "Гарбуз, 1 кг",
-    fullDescription: `Гарбуз із солодкою оранжевою м’якоттю.
+    description: "Із солодкою оранжевою м’якоттю, 1кг",
+    fullDescription: `Стиглий гарбуз із ніжним смаком.
 
-Для крем-супів, каш, запікання та випічки.`,
+Для крем-супу, каші, запікання та випічки.`,
   },
   {
     id: 61,
@@ -971,8 +971,8 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/radish.webp",
-    description: "Редис, пучок",
-    fullDescription: `Хрусткий редис із легкою гостротою.
+    description: "Хрусткий, із легкою гостротою, пучок",
+    fullDescription: `Молодий соковитий редис.
 
 Весняна основа для салатів і окрошки.`,
   },
@@ -987,8 +987,8 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/daikon.webp",
-    description: "Дайкон, 1 кг",
-    fullDescription: `Біла редька з м’яким соковитим смаком.
+    description: "Біла редька з м’яким смаком, 1кг",
+    fullDescription: `Соковитий дайкон без різкої гостроти.
 
 Для салатів, закусок і азійських страв.`,
   },
@@ -1003,8 +1003,8 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/celery-root.webp",
-    description: "Корінь селери, 1 кг",
-    fullDescription: `Ароматний корінь селери.
+    description: "Ароматний і пряний, 1кг",
+    fullDescription: `Свіжий корінь селери.
 
 Додасть смаку бульйонам, супам і пюре.`,
   },
@@ -1019,10 +1019,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/parsnip.webp",
-    description: "Пастернак, 1 кг",
-    fullDescription: `Білий корінь із солодкувато-пряним смаком.
+    description: "Солодкувато-пряний корінь, 1кг",
+    fullDescription: `Білий корінь пастернаку з приємним ароматом.
 
-Для супів, пюре та запікання з іншими овочами.`,
+Для супів, пюре та запікання з овочами.`,
   },
   {
     id: 65,
@@ -1035,8 +1035,8 @@ const products = [
     isNew: false,
     inStock: false,
     image: "/img/products/sweet-potato.webp",
-    description: "Батат, 1 кг",
-    fullDescription: `Солодка картопля з яскравою м’якоттю.
+    description: "Солодка картопля, 1кг",
+    fullDescription: `Батат із яскравою м’якоттю.
 
 Смачний запеченим, у пюре та як картопля фрі.`,
   },
@@ -1051,10 +1051,10 @@ const products = [
     isNew: true,
     inStock: true,
     image: "/img/products/corn.webp",
-    description: "Кукурудза в качанах, 1 шт.",
-    fullDescription: `Молода цукрова кукурудза.
+    description: "Молода цукрова в качані, 1шт",
+    fullDescription: `Соковита кукурудза з солодкими зернами.
 
-Варіть, запікайте на грилі або додавайте до салатів.`,
+Зваріть, запечіть на грилі або додайте до салату.`,
   },
   {
     id: 67,
@@ -1067,8 +1067,8 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/green-beans.webp",
-    description: "Стручкова квасоля, 500 г",
-    fullDescription: `Ніжні зелені стручки.
+    description: "Ніжні зелені стручки, 500г",
+    fullDescription: `Молода стручкова квасоля.
 
 Для гарнірів, рагу та теплих салатів.`,
   },
@@ -1083,8 +1083,8 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/dill.webp",
-    description: "Свіжий кріп, пучок",
-    fullDescription: `Ароматний молодий кріп.
+    description: "Молодий і ароматний, пучок",
+    fullDescription: `Свіжий кріп із грядки.
 
 Для салатів, супів, картоплі та консервації.`,
   },
@@ -1099,8 +1099,8 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/parsley.webp",
-    description: "Петрушка, пучок",
-    fullDescription: `Свіжа листова петрушка.
+    description: "Свіжа листова, пучок",
+    fullDescription: `Соковита петрушка з яскравим ароматом.
 
 Додасть свіжості супам, соусам і салатам.`,
   },
@@ -1115,8 +1115,8 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/cilantro.webp",
-    description: "Кінза, пучок",
-    fullDescription: `Пряна зелень із яскравим ароматом.
+    description: "Пряна ароматна зелень, пучок",
+    fullDescription: `Свіжа кінза з яскравим смаком.
 
 Для соусів, салатів, м’ясних і азійських страв.`,
   },
@@ -1131,8 +1131,8 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/basil.webp",
-    description: "Базилік, пучок",
-    fullDescription: `Зелений базилік із солодкуватим ароматом.
+    description: "Зелений, із солодкуватим ароматом, пучок",
+    fullDescription: `Свіжий базилік із ніжним листям.
 
 Для песто, салатів і пасти.`,
   },
@@ -1147,8 +1147,8 @@ const products = [
     isNew: true,
     inStock: true,
     image: "/img/products/mint.webp",
-    description: "Свіжа м’ята, пучок",
-    fullDescription: `Свіжа м’ята з прохолодним ароматом.
+    description: "Прохолодна й ароматна, пучок",
+    fullDescription: `Свіжа м’ята з ніжним листям.
 
 Для чаю, лимонадів і десертів.`,
   },
@@ -1163,8 +1163,8 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/spring-onion.webp",
-    description: "Зелена цибуля, пучок",
-    fullDescription: `Соковиті пера зеленої цибулі.
+    description: "Соковиті пера, пучок",
+    fullDescription: `Молода зелена цибуля.
 
 Для салатів, омлетів і супів.`,
   },
@@ -1179,8 +1179,8 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/spinach.webp",
-    description: "Шпинат, 200 г",
-    fullDescription: `Ніжне молоде листя шпинату.
+    description: "Ніжне молоде листя, 200г",
+    fullDescription: `Свіжий шпинат із м’яким смаком.
 
 Для салатів, смузі, омлетів і соусів.`,
   },
@@ -1195,8 +1195,8 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/arugula.webp",
-    description: "Рукола, 125 г",
-    fullDescription: `Рукола з пікантним горіховим смаком.
+    description: "Пікантна, з горіховим присмаком, 125г",
+    fullDescription: `Свіже листя руколи.
 
 Для салатів, піци та бутербродів.`,
   },
@@ -1211,10 +1211,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/iceberg-lettuce.webp",
-    description: "Салат айсберг, 1 шт.",
-    fullDescription: `Хрусткий соковитий салат.
+    description: "Хрусткий і соковитий, 1шт",
+    fullDescription: `Щільна головка салату з ніжним смаком.
 
-Основа для салатів, бургерів і шаурми.`,
+Для салатів, бургерів і шаурми.`,
   },
   {
     id: 77,
@@ -1227,10 +1227,10 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/champignons.webp",
-    description: "Печериці, 1 кг",
-    fullDescription: `Свіжі білі печериці.
+    description: "Свіжі, вирощені на фермі, 1кг",
+    fullDescription: `Печериці з ніжним смаком.
 
-Для супів, підлив, піци та жарених страв.`,
+Для супів, підлив, піци та смаження.`,
   },
   {
     id: 78,
@@ -1243,8 +1243,8 @@ const products = [
     isNew: true,
     inStock: true,
     image: "/img/products/porcini.webp",
-    description: "Білі гриби, 1 кг",
-    fullDescription: `Лісові білі гриби з насиченим ароматом.
+    description: "Лісові, з насиченим ароматом, 1кг",
+    fullDescription: `Добірні білі гриби.
 
 Для супів, соусів, смаження та сушіння.`,
   },
@@ -1259,8 +1259,8 @@ const products = [
     isNew: false,
     inStock: false,
     image: "/img/products/oyster-mushrooms.webp",
-    description: "Гливи, 1 кг",
-    fullDescription: `Ніжні гливи з м’яким грибним смаком.
+    description: "Ніжні, з м’яким грибним смаком, 1кг",
+    fullDescription: `Свіжі гливи.
 
 Смачні смаженими, у супах і на грилі.`,
   },
@@ -1275,11 +1275,11 @@ const products = [
     discount: 0,
     isNew: false,
     inStock: true,
-    image: "/img/products/milk.webp",
-    description: "Пастеризоване молоко 2,5%",
-    fullDescription: `Натуральне коров’яче молоко середньої жирності.
+    image: "/img/products/milk-farm.webp",
+    description: "Пастеризоване коров’яче, 900мл",
+    fullDescription: `Натуральне молоко середньої жирності.
 
-Підходить для кави, каш, випічки та щоденного вживання.`,
+Для кави, каш, випічки та щоденного столу.`,
   },
   {
     id: 81,
@@ -1291,11 +1291,11 @@ const products = [
     discount: 0,
     isNew: false,
     inStock: true,
-    image: "/img/products/baked-milk.webp",
-    description: "Пряжене молоко 3,2%, 900 г",
-    fullDescription: `Молоко, довго томлене в печі, з карамельним відтінком смаку.
+    image: "/img/products/baked-milk-farm.webp",
+    description: "Томлене, 3,2%, 900г",
+    fullDescription: `Молоко, довго томлене до кремового кольору й карамельного смаку.
 
-Смачне саме по собі, у кашах і випічці.`,
+Смачне саме, у кашах і випічці.`,
   },
   {
     id: 82,
@@ -1307,110 +1307,46 @@ const products = [
     discount: 0,
     isNew: false,
     inStock: true,
-    image: "/img/products/goat-milk.webp",
-    description: "Фермерське козяче молоко, 1 л",
-    fullDescription: `Ніжне козяче молоко з ферми.
+    image: "/img/products/goat-milk-farm.webp",
+    description: "Свіже фермерське, 1л",
+    fullDescription: `Ніжне козяче молоко, яке легко засвоюється.
 
-Легко засвоюється, підходить для щоденного раціону.`,
+Для щоденного раціону, каш і напоїв.`,
   },
   {
     id: 83,
-    name: "Грецький йогурт 1 кг",
+    name: "Кефір 1%",
     group: "Молочне та яйця",
     category: "Кисломолочне",
-    price: 165,
-    onSale: true,
-    discount: 30,
+    price: 42,
+    onSale: false,
+    discount: 0,
     isNew: false,
     inStock: true,
-    image: "https://images.silpo.ua/v2/products/1600x1600/webp/8b8fe85a-e0a1-4b0e-98ff-09acaefe5e9d.png",
-    description: "Натуральний грецький йогурт",
-    fullDescription: `Густий грецький йогурт із ніжною кремовою текстурою.
+    image: "/img/products/kefir-bottle.webp",
+    description: "Легкий, із живими культурами, 900г",
+    fullDescription: `Кефір із ніжним кисломолочним смаком.
 
-Підходить для сніданків, десертів, соусів або поєднання з фруктами.`,
+Для щоденного раціону, смузі та окрошки.`,
   },
   {
     id: 84,
-    name: "Кисломолочний напій з лісовими ягодами",
-    group: "Молочне та яйця",
-    category: "Кисломолочне",
-    price: 28,
-    onSale: false,
-    discount: 0,
-    isNew: true,
-    inStock: true,
-    image: "https://images.silpo.ua/v2/products/1600x1600/webp/80b18c4c-5780-426e-9cd4-c5e360c0a968.png",
-    description: "Кисломолочний напій з ягодами",
-    fullDescription: `Кисломолочний напій із приємним смаком лісових ягід.
-
-Має ніжну текстуру та освіжаючий смак. Підходить для щоденного вживання.`,
-  },
-  {
-    id: 85,
-    name: "Йогурт із шоколадними кульками 100 г",
-    group: "Молочне та яйця",
-    category: "Кисломолочне",
-    price: 42,
-    onSale: false,
-    discount: 0,
-    isNew: false,
-    inStock: true,
-    image: "https://images.silpo.ua/v2/products/1600x1600/webp/3cf71fa8-e0e1-469d-8188-846823ffbc1d.png",
-    description: "Йогурт з шоколадними кульками",
-    fullDescription: `Йогурт із ніжною текстурою та хрусткими шоколадними кульками.
-
-Поєднання молочного смаку та солодкого шоколаду робить його чудовим десертом.`,
-  },
-  {
-    id: 86,
-    name: "Протеїновий шоколадний пудинг",
-    group: "Молочне та яйця",
-    category: "Кисломолочне",
-    price: 75,
-    onSale: false,
-    discount: 0,
-    isNew: false,
-    inStock: true,
-    image: "https://images.silpo.ua/v2/products/1600x1600/webp/f11fe26c-7b9b-4348-90fb-828571c59f1b.png",
-    description: "Протеїновий шоколадний пудинг",
-    fullDescription: `Ніжний молочний десерт із шоколадним смаком та високим вмістом білка.
-
-Підходить для перекусу після тренування або як поживний десерт.`,
-  },
-  {
-    id: 87,
-    name: "Кефір 1% 900г",
-    group: "Молочне та яйця",
-    category: "Кисломолочне",
-    price: 42,
-    onSale: false,
-    discount: 0,
-    isNew: false,
-    inStock: true,
-    image: "/img/products/kefir.webp",
-    description: "Класичний кефір 1%",
-    fullDescription: `Кефір із ніжним кисломолочним смаком та легкою текстурою.
-
-Підходить для щоденного раціону або приготування смузі.`,
-  },
-  {
-    id: 88,
     name: "Ряжанка",
     group: "Молочне та яйця",
     category: "Кисломолочне",
     price: 45,
     onSale: true,
     discount: 10,
-    isNew: false,
+    isNew: true,
     inStock: true,
-    image: "/img/products/ryazhenka.webp",
-    description: "Ряжанка 4%, 900 г",
-    fullDescription: `Кисломолочний напій із пряженого молока.
+    image: "/img/products/ryazhanka-bottle.webp",
+    description: "Із пряженого молока, 4%, 900г",
+    fullDescription: `Густа ряжанка з м’яким карамельним смаком.
 
-Має ніжний смак і густу текстуру.`,
+Смачна охолодженою на сніданок чи перекус.`,
   },
   {
-    id: 89,
+    id: 85,
     name: "Айран",
     group: "Молочне та яйця",
     category: "Кисломолочне",
@@ -1419,30 +1355,30 @@ const products = [
     discount: 0,
     isNew: false,
     inStock: true,
-    image: "/img/products/ayran.webp",
-    description: "Айран, 1 л",
-    fullDescription: `Освіжаючий солонуватий кисломолочний напій.
+    image: "/img/products/ayran-bottle.webp",
+    description: "Освіжний і злегка солоний, 1л",
+    fullDescription: `Традиційний кисломолочний напій.
 
-Добре втамовує спрагу, смачний до м’ясних страв.`,
+Втамовує спрагу й смакує до м’ясних страв.`,
   },
   {
-    id: 90,
+    id: 86,
     name: "Натуральний йогурт",
     group: "Молочне та яйця",
     category: "Кисломолочне",
     price: 55,
     onSale: false,
     discount: 0,
-    isNew: true,
+    isNew: false,
     inStock: true,
-    image: "/img/products/yogurt.webp",
-    description: "Йогурт без добавок, 400 г",
-    fullDescription: `Густий натуральний йогурт без цукру.
+    image: "/img/products/yogurt-natural.webp",
+    description: "Густий, без цукру та добавок, 400г",
+    fullDescription: `Йогурт із молока та закваски.
 
-Для сніданків, соусів, гранол і смузі.`,
+Для сніданків, соусів, граноли та смузі.`,
   },
   {
-    id: 91,
+    id: 87,
     name: "Сметана",
     group: "Молочне та яйця",
     category: "Кисломолочне",
@@ -1450,15 +1386,15 @@ const products = [
     onSale: false,
     discount: 0,
     isNew: false,
-    inStock: false,
-    image: "/img/products/sour-cream.webp",
-    description: "Сметана 20%, 350 г",
-    fullDescription: `Густа фермерська сметана.
+    inStock: true,
+    image: "/img/products/sour-cream-jar.webp",
+    description: "Густа фермерська, 20%, 350г",
+    fullDescription: `Ніжна сметана з вершковим смаком.
 
 До борщу, вареників, млинців і для випічки.`,
   },
   {
-    id: 92,
+    id: 88,
     name: "Кисломолочний сир",
     group: "Молочне та яйця",
     category: "Кисломолочне",
@@ -1468,13 +1404,13 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/cottage-cheese.webp",
-    description: "Сир кисломолочний 9%, 500 г",
-    fullDescription: `Домашній сир із ніжною зернистою текстурою.
+    description: "Домашній зернистий, 9%, 500г",
+    fullDescription: `Свіжий сир із ніжною текстурою.
 
 Для сирників, запіканок, вареників і сніданків.`,
   },
   {
-    id: 93,
+    id: 89,
     name: "Сир твердий Гауда",
     group: "Молочне та яйця",
     category: "Сири",
@@ -1483,62 +1419,62 @@ const products = [
     discount: 0,
     isNew: true,
     inStock: true,
-    image: "/img/products/cheese-gouda.webp",
-    description: "Твердий сир Гауда",
-    fullDescription: `Твердий сир із ніжним вершковим смаком та еластичною текстурою.
+    image: "/img/products/cheese-gouda-board.webp",
+    description: "Вершковий і еластичний, 300г",
+    fullDescription: `Твердий сир із м’яким смаком, добре плавиться.
 
-Добре плавиться. Підходить для сендвічів, пасти та гарячих страв.`,
+Для сендвічів, пасти та гарячих страв.`,
   },
   {
-    id: 94,
+    id: 90,
     name: "Моцарела",
     group: "Молочне та яйця",
     category: "Сири",
     price: 85,
     onSale: false,
     discount: 0,
-    isNew: false,
+    isNew: true,
     inStock: true,
     image: "/img/products/mozzarella.webp",
-    description: "Моцарела, 125 г",
-    fullDescription: `Ніжний сир у розсолі.
+    description: "Ніжний молодий сир у розсолі, 125г",
+    fullDescription: `Соковита моцарела з молочним смаком.
 
 Для салату капрезе, піци та запікання.`,
   },
   {
-    id: 95,
+    id: 91,
     name: "Бринза",
     group: "Молочне та яйця",
     category: "Сири",
-    price: 190,
+    price: 320,
     onSale: false,
     discount: 0,
     isNew: false,
-    inStock: true,
+    inStock: false,
     image: "/img/products/brynza.webp",
-    description: "Бринза, 1 кг",
-    fullDescription: `Солоний розсольний сир з овечого молока.
+    description: "Розсольна з овечого молока, 1кг",
+    fullDescription: `Солонувата бринза за карпатською традицією.
 
-Для салатів, банош і випічки.`,
+Для салатів, баношу та випічки.`,
   },
   {
-    id: 96,
+    id: 92,
     name: "Фета",
     group: "Молочне та яйця",
     category: "Сири",
     price: 110,
     onSale: true,
     discount: 20,
-    isNew: true,
+    isNew: false,
     inStock: true,
     image: "/img/products/feta.webp",
-    description: "Фета, 200 г",
-    fullDescription: `Розсольний сир із ніжною розсипчастою текстурою.
+    description: "Розсипчаста розсольна, 200г",
+    fullDescription: `Сир із виразним солонуватим смаком.
 
-Головний інгредієнт грецького салату.`,
+Головна складова грецького салату.`,
   },
   {
-    id: 97,
+    id: 93,
     name: "Пармезан",
     group: "Молочне та яйця",
     category: "Сири",
@@ -1548,13 +1484,13 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/parmesan.webp",
-    description: "Твердий витриманий сир, 200 г",
-    fullDescription: `Твердий сир із насиченим горіховим смаком.
+    description: "Твердий витриманий, 200г",
+    fullDescription: `Сир із насиченим горіховим смаком.
 
-Натирайте на пасту, різото й салати.`,
+Натирайте на пасту, різото та салати.`,
   },
   {
-    id: 98,
+    id: 94,
     name: "Сулугуні",
     group: "Молочне та яйця",
     category: "Сири",
@@ -1564,45 +1500,45 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/suluguni.webp",
-    description: "Сулугуні, 1 кг",
-    fullDescription: `Шаруватий розсольний сир із солонуватим смаком.
+    description: "Шаруватий розсольний сир, 1кг",
+    fullDescription: `Пружний сир із солонуватим смаком.
 
 Для хачапурі, запікання та закусок.`,
   },
   {
-    id: 99,
+    id: 95,
     name: "Вершки",
     group: "Молочне та яйця",
     category: "Масло й вершки",
-    price: 70,
+    price: 95,
     onSale: false,
     discount: 0,
     isNew: false,
     inStock: true,
-    image: "/img/products/cream.webp",
-    description: "Вершки 20%, 500 мл",
-    fullDescription: `Натуральні вершки для кави й соусів.
+    image: "/img/products/cream-jar.webp",
+    description: "Натуральні, 20%, 500мл",
+    fullDescription: `Свіжі вершки з ніжним смаком.
 
-Додадуть ніжності супам, пасті та десертам.`,
+Для кави, соусів, крем-супів, пасти й десертів.`,
   },
   {
-    id: 100,
+    id: 96,
     name: "Вершкове масло",
     group: "Молочне та яйця",
     category: "Масло й вершки",
     price: 95,
     onSale: true,
     discount: 25,
-    isNew: false,
+    isNew: true,
     inStock: true,
     image: "/img/products/butter.webp",
-    description: "Масло вершкове 82%, 200 г",
-    fullDescription: `Масло з натуральних вершків.
+    description: "Із натуральних вершків, 82%, 200г",
+    fullDescription: `Масло з чистим вершковим смаком.
 
 Для бутербродів, випічки та смаження.`,
   },
   {
-    id: 101,
+    id: 97,
     name: "Яйця курячі С1",
     group: "Молочне та яйця",
     category: "Яйця",
@@ -1612,29 +1548,29 @@ const products = [
     isNew: false,
     inStock: false,
     image: "/img/products/eggs.webp",
-    description: "Курячі яйця С1",
-    fullDescription: `Свіжі курячі яйця категорії С1.
+    description: "Свіжі, категорії С1, 10шт",
+    fullDescription: `Курячі яйця для щоденної кухні.
 
-Підходять для сніданків, випічки та приготування різноманітних страв.`,
+Для сніданків, випічки та різноманітних страв.`,
   },
   {
-    id: 102,
+    id: 98,
     name: "Яйця білі",
     group: "Молочне та яйця",
     category: "Яйця",
     price: 70,
     onSale: false,
     discount: 0,
-    isNew: true,
+    isNew: false,
     inStock: true,
     image: "/img/products/eggs-white.webp",
-    description: "Курячі яйця з білою шкаралупою, 10 шт.",
-    fullDescription: `Свіжі курячі яйця.
+    description: "Курячі з білою шкаралупою, 10шт",
+    fullDescription: `Свіжі яйця з ферми.
 
 Для сніданків, випічки та салатів.`,
   },
   {
-    id: 103,
+    id: 99,
     name: "Яйця коричневі",
     group: "Молочне та яйця",
     category: "Яйця",
@@ -1644,13 +1580,13 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/eggs-brown.webp",
-    description: "Фермерські яйця, 10 шт.",
-    fullDescription: `Яйця від курей вільного вигулу.
+    description: "Від курей вільного вигулу, 10шт",
+    fullDescription: `Фермерські яйця з яскравим жовтком.
 
-Мають яскравий жовток і насичений смак.`,
+Насичений смак для омлетів, яєчні та випічки.`,
   },
   {
-    id: 104,
+    id: 100,
     name: "Яйця перепелині",
     group: "Молочне та яйця",
     category: "Яйця",
@@ -1660,14 +1596,14 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/eggs-quail.webp",
-    description: "Перепелині яйця, 20 шт.",
-    fullDescription: `Маленькі перепелині яйця.
+    description: "Маленькі й поживні, 20шт",
+    fullDescription: `Свіжі перепелині яйця.
 
 Для салатів, закусок і дитячого меню.`,
   },
   // ===== М'ЯСО ТА РИБА =====
   {
-    id: 105,
+    id: 101,
     name: "Свиняча вирізка",
     group: "М'ясо та риба",
     category: "М'ясо",
@@ -1675,31 +1611,31 @@ const products = [
     onSale: false,
     discount: 0,
     isNew: false,
-    inStock: false,
+    inStock: true,
     image: "/img/products/pork-tenderloin.webp",
-    description: "Свиняча вирізка, 1 кг",
-    fullDescription: `Найніжніша частина свинини.
+    description: "Найніжніша частина туші, 1кг",
+    fullDescription: `Пісна свинина з м’якою текстурою.
 
 Для медальйонів, запікання та відбивних.`,
   },
   {
-    id: 106,
+    id: 102,
     name: "Свиняча шия",
     group: "М'ясо та риба",
     category: "М'ясо",
     price: 260,
     onSale: false,
     discount: 0,
-    isNew: false,
+    isNew: true,
     inStock: true,
     image: "/img/products/pork-neck.webp",
-    description: "Свиняча шия, 1 кг",
-    fullDescription: `Соковите м’ясо з прожилками жиру.
+    description: "Соковита, з прожилками, 1кг",
+    fullDescription: `М’ясо з рівномірними прожилками жиру.
 
 Найкраща для шашлику та запікання.`,
   },
   {
-    id: 107,
+    id: 103,
     name: "Свинячі реберця",
     group: "М'ясо та риба",
     category: "М'ясо",
@@ -1709,29 +1645,29 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/pork-ribs.webp",
-    description: "Свинячі реберця, 1 кг",
-    fullDescription: `М’ясисті реберця.
+    description: "М’ясисті, 1кг",
+    fullDescription: `Свіжі реберця з ферми.
 
 Для запікання в маринаді, гриля та супів.`,
   },
   {
-    id: 108,
+    id: 104,
     name: "Яловича вирізка",
     group: "М'ясо та риба",
     category: "М'ясо",
     price: 650,
     onSale: true,
     discount: 10,
-    isNew: true,
+    isNew: false,
     inStock: true,
     image: "/img/products/beef-tenderloin.webp",
-    description: "Яловича вирізка, 1 кг",
-    fullDescription: `Ніжна яловича вирізка.
+    description: "Ніжна добірна яловичина, 1кг",
+    fullDescription: `М’яка пісна частина туші.
 
 Для стейків, тартару та ростбіфу.`,
   },
   {
-    id: 109,
+    id: 105,
     name: "Стейк рибай",
     group: "М'ясо та риба",
     category: "М'ясо",
@@ -1739,15 +1675,15 @@ const products = [
     onSale: false,
     discount: 0,
     isNew: false,
-    inStock: true,
+    inStock: false,
     image: "/img/products/ribeye.webp",
-    description: "Стейк рибай, 1 кг",
-    fullDescription: `Мармурова яловичина для стейка.
+    description: "Мармурова яловичина, 1кг",
+    fullDescription: `Соковитий стейк із тонкими жировими прожилками.
 
-Обсмажте на сильному вогні до бажаної прожарки.`,
+Обсмажте на сильному вогні до бажаного ступеня просмаження.`,
   },
   {
-    id: 110,
+    id: 106,
     name: "Фарш",
     group: "М'ясо та риба",
     category: "М'ясо",
@@ -1757,13 +1693,29 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/minced-meat.webp",
-    description: "Фарш свино-яловичий, 1 кг",
-    fullDescription: `Домашній фарш зі свинини та яловичини.
+    description: "Свинина та яловичина, 1кг",
+    fullDescription: `Свіжий фарш домашнього приготування.
 
-Для котлет, тефтель, голубців і соусу болоньєзе.`,
+Для котлет, тефтель, голубців і болоньєзе.`,
   },
   {
-    id: 111,
+    id: 107,
+    name: "Яловича печінка",
+    group: "М'ясо та риба",
+    category: "М'ясо",
+    price: 140,
+    onSale: true,
+    discount: 15,
+    isNew: true,
+    inStock: true,
+    image: "/img/products/liver.webp",
+    description: "Свіжа й ніжна, 1кг",
+    fullDescription: `Добірна яловича печінка.
+
+Для паштету, смаження з цибулею та підлив.`,
+  },
+  {
+    id: 108,
     name: "Куряче філе",
     group: "М'ясо та риба",
     category: "Птиця",
@@ -1773,29 +1725,13 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/chicken-fillet.webp",
-    description: "Охолоджене куряче філе",
-    fullDescription: `Ніжне куряче філе з високим вмістом білка.
+    description: "Охолоджене, багате на білок, 1кг",
+    fullDescription: `Ніжне м’ясо курки без шкіри та кісток.
 
-Підходить для запікання, гриля або приготування дієтичних страв.`,
+Для запікання, гриля та легких страв.`,
   },
   {
-    id: 112,
-    name: "Печінка",
-    group: "М'ясо та риба",
-    category: "Птиця",
-    price: 110,
-    onSale: true,
-    discount: 15,
-    isNew: false,
-    inStock: true,
-    image: "/img/products/liver.webp",
-    description: "Куряча печінка, 1 кг",
-    fullDescription: `Свіжа ніжна печінка.
-
-Для паштету, смаження з цибулею та підлив.`,
-  },
-  {
-    id: 113,
+    id: 109,
     name: "Курячі стегна",
     group: "М'ясо та риба",
     category: "Птиця",
@@ -1805,29 +1741,29 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/chicken-thighs.webp",
-    description: "Курячі стегна, 1 кг",
-    fullDescription: `Соковиті стегна фермерської курки.
+    description: "Соковиті, від фермерської курки, 1кг",
+    fullDescription: `Курячі стегна з насиченим смаком.
 
 Для запікання, гриля та тушкування.`,
   },
   {
-    id: 114,
+    id: 110,
     name: "Курячі крильця",
     group: "М'ясо та риба",
     category: "Птиця",
     price: 120,
     onSale: false,
     discount: 0,
-    isNew: true,
+    isNew: false,
     inStock: true,
     image: "/img/products/chicken-wings.webp",
-    description: "Курячі крильця, 1 кг",
-    fullDescription: `Крильця для запікання й гриля.
+    description: "Для духовки та гриля, 1кг",
+    fullDescription: `Свіжі крильця з ферми.
 
-Смачні в медово-гірчичному маринаді.`,
+Особливо смачні в медово-гірчичному маринаді.`,
   },
   {
-    id: 115,
+    id: 111,
     name: "Курячі гомілки",
     group: "М'ясо та риба",
     category: "Птиця",
@@ -1837,13 +1773,13 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/chicken-drumsticks.webp",
-    description: "Курячі гомілки, 1 кг",
-    fullDescription: `М’ясисті курячі гомілки.
+    description: "М’ясисті й соковиті, 1кг",
+    fullDescription: `Свіжі курячі гомілки.
 
 Для запікання в духовці та на грилі.`,
   },
   {
-    id: 116,
+    id: 112,
     name: "Ціла курка",
     group: "М'ясо та риба",
     category: "Птиця",
@@ -1853,13 +1789,13 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/whole-chicken.webp",
-    description: "Тушка курки, 1 кг",
-    fullDescription: `Фермерська курка цілою тушкою.
+    description: "Фермерська тушка, 1кг",
+    fullDescription: `Курка вільного вигулу з насиченим смаком.
 
 Для запікання, бульйону та святкового столу.`,
   },
   {
-    id: 117,
+    id: 113,
     name: "Філе індички",
     group: "М'ясо та риба",
     category: "Птиця",
@@ -1867,32 +1803,32 @@ const products = [
     onSale: false,
     discount: 0,
     isNew: false,
-    inStock: false,
+    inStock: true,
     image: "/img/products/turkey-fillet.webp",
-    description: "Філе індички, 1 кг",
-    fullDescription: `Ніжне дієтичне м’ясо індички.
+    description: "Ніжне дієтичне м’ясо, 1кг",
+    fullDescription: `Пісне філе індички.
 
 Для запікання, котлет і салатів.`,
   },
   {
-    id: 118,
-    name: "Качка",
+    id: 114,
+    name: "Качине філе",
     group: "М'ясо та риба",
     category: "Птиця",
     price: 240,
     onSale: false,
     discount: 0,
-    isNew: false,
+    isNew: true,
     inStock: true,
     image: "/img/products/duck.webp",
-    description: "Філе качки, 1 кг",
-    fullDescription: `Насичене м’ясо качки.
+    description: "Соковите, з насиченим смаком, 1кг",
+    fullDescription: `Соковите качине філе.
 
-Запікайте з яблуками або обсмажуйте до хрусткої шкірки.`,
+Запікайте з яблуками або смажте до хрусткої шкірки.`,
   },
   {
-    id: 119,
-    name: "Хамон Серрано",
+    id: 115,
+    name: "Хамон",
     group: "М'ясо та риба",
     category: "Ковбаси й делікатеси",
     price: 245,
@@ -1901,13 +1837,13 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/jamon-serrano.webp",
-    description: "Іспанський хамон Serrano",
-    fullDescription: `Традиційний іспанський хамон із витриманого свинячого м’яса.
+    description: "В’ялений, Іспанія, 100г",
+    fullDescription: `Свинина, в’ялена за іспанською традицією, з насиченим ароматом.
 
-Має насичений аромат і делікатний смак. Підходить для м’ясних тарілок та закусок.`,
+Для м’ясної тарілки та закусок.`,
   },
   {
-    id: 120,
+    id: 116,
     name: "М'ясо-сирне асорті",
     group: "М'ясо та риба",
     category: "Ковбаси й делікатеси",
@@ -1917,14 +1853,14 @@ const products = [
     isNew: false,
     inStock: true,
     image: "https://img.auchan.ua/rx/q_90,ofmt_webp,w_1200,h_572.4/auchan.ua/media/catalog/product/3/9/3914a16e05d28c0fd1f17a56e2dd7e7d500faca44e5d939cbbf5a911112d16a3.jpeg",
-    description: "М'ясо-сирне асорті",
-    fullDescription: `Набір із різних видів м’яса та сиру.
+    description: "Добірка м’яса та сиру, 400г",
+    fullDescription: `Кілька видів м’ясних делікатесів і сиру.
 
-Чудово підходить для святкової подачі або закусок.`,
+Для святкового столу та закусок до компанії.`,
   },
   {
-    id: 121,
-    name: "Хамон Іберіко",
+    id: 117,
+    name: "Хамон витриманий",
     group: "М'ясо та риба",
     category: "Ковбаси й делікатеси",
     price: 345,
@@ -1933,13 +1869,13 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/jamon-iberico.webp",
-    description: "Хамон Іберіко",
-    fullDescription: `Преміальний хамон із витриманого м’яса.
+    description: "Тривала витримка, Іспанія, 100г",
+    fullDescription: `Хамон із глибоким ароматом і ніжною текстурою.
 
-Має глибокий аромат та ніжну текстуру. Ідеально підходить для гастрономічних закусок.`,
+Подавайте тонкими скибками як вишукану закуску.`,
   },
   {
-    id: 122,
+    id: 118,
     name: "Бекон",
     group: "М'ясо та риба",
     category: "Ковбаси й делікатеси",
@@ -1949,13 +1885,13 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/bacon.webp",
-    description: "Бекон сирокопчений, 100 г",
-    fullDescription: `Ароматний бекон тонкими скибочками.
+    description: "Сирокопчений, скибочками, 100г",
+    fullDescription: `Ароматна копчена свиняча грудинка.
 
-Для сніданків, пасти карбонара та бургерів.`,
+Для сніданків, карбонари та бургерів.`,
   },
   {
-    id: 123,
+    id: 119,
     name: "Шинка",
     group: "М'ясо та риба",
     category: "Ковбаси й делікатеси",
@@ -1965,29 +1901,29 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/ham.webp",
-    description: "Шинка варена, 1 кг",
-    fullDescription: `Ніжна варена шинка.
+    description: "Ніжна варена свинина, 1кг",
+    fullDescription: `Шинка з м’яким смаком.
 
 Для бутербродів, салатів і запіканок.`,
   },
   {
-    id: 124,
+    id: 120,
     name: "Буженина",
     group: "М'ясо та риба",
     category: "Ковбаси й делікатеси",
     price: 420,
     onSale: true,
     discount: 25,
-    isNew: false,
+    isNew: true,
     inStock: true,
     image: "/img/products/baked-pork.webp",
-    description: "Буженина, 1 кг",
-    fullDescription: `Запечена свинина зі спеціями за домашнім рецептом.
+    description: "Запечена за домашнім рецептом, 1кг",
+    fullDescription: `Свинина, запечена зі спеціями та часником.
 
-Чудова холодна закуска до святкового столу.`,
+Холодна закуска для святкового столу.`,
   },
   {
-    id: 125,
+    id: 121,
     name: "Сиров'ялена ковбаса",
     group: "М'ясо та риба",
     category: "Ковбаси й делікатеси",
@@ -1997,29 +1933,29 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/cured-sausage.webp",
-    description: "Сиров’ялена ковбаса, 200 г",
-    fullDescription: `Витримана ковбаса з пряним ароматом.
+    description: "Витримана, з пряним ароматом, 200г",
+    fullDescription: `Ковбаса природного в’ялення.
 
 Для м’ясної тарілки та закусок.`,
   },
   {
-    id: 126,
+    id: 122,
     name: "Домашня ковбаса",
     group: "М'ясо та риба",
     category: "Ковбаси й делікатеси",
     price: 350,
     onSale: false,
     discount: 0,
-    isNew: true,
+    isNew: false,
     inStock: true,
     image: "/img/products/homemade-sausage.webp",
-    description: "Домашня ковбаса, 1 кг",
-    fullDescription: `Ковбаса з рубленої свинини з часником.
+    description: "Із рубленої свинини з часником, 1кг",
+    fullDescription: `Ковбаса за сільським рецептом.
 
 Смажте на пательні або запікайте на грилі.`,
   },
   {
-    id: 127,
+    id: 123,
     name: "Лосось слабосолений",
     group: "М'ясо та риба",
     category: "Риба й морепродукти",
@@ -2029,13 +1965,13 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/salmon.webp",
-    description: "Слабосолений лосось",
-    fullDescription: `Філе лосося зі слабким солінням.
+    description: "Філе делікатного посолу, 200г",
+    fullDescription: `Ніжний лосось зі слабким солінням.
 
-Має ніжну текстуру та делікатний смак. Підходить для салатів, закусок або сендвічів.`,
+Для салатів, закусок і сендвічів.`,
   },
   {
-    id: 128,
+    id: 124,
     name: "Форель",
     group: "М'ясо та риба",
     category: "Риба й морепродукти",
@@ -2045,13 +1981,13 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/trout.webp",
-    description: "Форель охолоджена, 1 кг",
-    fullDescription: `Свіжа форель із ніжним рожевим м’ясом.
+    description: "Охолоджена, з рожевим м’ясом, 1кг",
+    fullDescription: `Свіжа форель із ніжним смаком.
 
 Для запікання, гриля та стейків.`,
   },
   {
-    id: 129,
+    id: 125,
     name: "Скумбрія",
     group: "М'ясо та риба",
     category: "Риба й морепродукти",
@@ -2061,30 +1997,30 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/mackerel.webp",
-    description: "Скумбрія, 1 кг",
-    fullDescription: `Жирна риба з насиченим смаком.
+    description: "Жирна морська риба, 1кг",
+    fullDescription: `Скумбрія з насиченим смаком.
 
 Смачна запеченою, копченою та на грилі.`,
   },
   {
-    id: 130,
+    id: 126,
     name: "Оселедець",
     group: "М'ясо та риба",
     category: "Риба й морепродукти",
     price: 140,
     onSale: false,
     discount: 0,
-    isNew: false,
-    inStock: false,
+    isNew: true,
+    inStock: true,
     image: "/img/products/herring.webp",
-    description: "Оселедець солоний, 1 кг",
-    fullDescription: `Ніжний солоний оселедець.
+    description: "Ніжний солоний, 1кг",
+    fullDescription: `Оселедець традиційного посолу.
 
-Класика до картоплі, для «шуби» та форшмаку.`,
+До картоплі, для «шуби» та форшмаку.`,
   },
   {
-    id: 131,
-    name: "Дорадо",
+    id: 127,
+    name: "Дорада",
     group: "М'ясо та риба",
     category: "Риба й морепродукти",
     price: 420,
@@ -2093,29 +2029,29 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/dorado.webp",
-    description: "Дорадо охолоджена, 1 кг",
-    fullDescription: `Середземноморська риба з білим ніжним м’ясом.
+    description: "Середземноморська, охолоджена, 1кг",
+    fullDescription: `Риба з білим ніжним м’ясом.
 
 Запікайте цілою з лимоном і травами.`,
   },
   {
-    id: 132,
-    name: "Сибас",
+    id: 128,
+    name: "Сібас",
     group: "М'ясо та риба",
     category: "Риба й морепродукти",
     price: 440,
     onSale: true,
     discount: 10,
-    isNew: true,
+    isNew: false,
     inStock: true,
     image: "/img/products/sea-bass.webp",
-    description: "Сибас охолоджений, 1 кг",
+    description: "Охолоджений лаврак, 1кг",
     fullDescription: `Риба з соковитим білим м’ясом.
 
 Для гриля та запікання в духовці.`,
   },
   {
-    id: 133,
+    id: 129,
     name: "Короп",
     group: "М'ясо та риба",
     category: "Риба й морепродукти",
@@ -2125,13 +2061,13 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/carp.webp",
-    description: "Живий короп, 1 кг",
-    fullDescription: `Ставковий короп.
+    description: "Живий ставковий, 1кг",
+    fullDescription: `Свіжий короп із рибного господарства.
 
 Для смаження, запікання та юшки.`,
   },
   {
-    id: 134,
+    id: 130,
     name: "Креветки",
     group: "М'ясо та риба",
     category: "Риба й морепродукти",
@@ -2139,15 +2075,15 @@ const products = [
     onSale: false,
     discount: 0,
     isNew: false,
-    inStock: true,
+    inStock: false,
     image: "/img/products/shrimp.webp",
-    description: "Креветки варено-морожені, 500 г",
-    fullDescription: `Креветки для салатів і пасти.
+    description: "Варено-морожені, 500г",
+    fullDescription: `Креветки з ніжним смаком для салатів і пасти.
 
-Достатньо прогріти 2–3 хвилини.`,
+Достатньо швидко прогріти.`,
   },
   {
-    id: 135,
+    id: 131,
     name: "Мідії",
     group: "М'ясо та риба",
     category: "Риба й морепродукти",
@@ -2157,30 +2093,30 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/mussels.webp",
-    description: "Мідії, 500 г",
-    fullDescription: `Мідії для пасти, супів і закусок.
+    description: "Очищені морожені, 500г",
+    fullDescription: `М’ясо мідій із морським ароматом.
 
-Смачні у вершковому чи томатному соусі.`,
+Для пасти, супів і страв у вершковому чи томатному соусі.`,
   },
   {
-    id: 136,
+    id: 132,
     name: "Кальмари",
     group: "М'ясо та риба",
     category: "Риба й морепродукти",
     price: 150,
     onSale: true,
     discount: 15,
-    isNew: false,
+    isNew: true,
     inStock: true,
     image: "/img/products/squid.webp",
-    description: "Кальмари, 500 г",
-    fullDescription: `Очищені тушки кальмара.
+    description: "Очищені тушки, 500г",
+    fullDescription: `Ніжні кальмари.
 
 Для салатів, смаження кільцями та гриля.`,
   },
   // ===== БАКАЛІЯ =====
   {
-    id: 137,
+    id: 133,
     name: "Паста пене",
     group: "Бакалія",
     category: "Крупи й макарони",
@@ -2189,30 +2125,30 @@ const products = [
     discount: 0,
     isNew: false,
     inStock: true,
-    image: "/img/mainimg.png",
-    description: "Паста Penne",
-    fullDescription: `Макарони з твердих сортів пшениці.
+    image: "/img/products/penne.webp",
+    description: "Із твердих сортів пшениці, 500г",
+    fullDescription: `Макарони-пір’я, що тримають форму після варіння.
 
-Зберігають форму після варіння. Підходять для соусів та запіканок.`,
+Для соусів і запіканок.`,
   },
   {
-    id: 138,
+    id: 134,
     name: "Гречка",
     group: "Бакалія",
     category: "Крупи й макарони",
     price: 60,
     onSale: false,
     discount: 0,
-    isNew: true,
+    isNew: false,
     inStock: true,
     image: "/img/products/buckwheat.webp",
-    description: "Гречана крупа, 1 кг",
-    fullDescription: `Ядриця з насиченим смаком.
+    description: "Добірна ядриця, 1кг",
+    fullDescription: `Крупа з насиченим горіховим смаком.
 
-Для гарнірів, каш і котлет.`,
+Для гарнірів, каш і гречаників.`,
   },
   {
-    id: 139,
+    id: 135,
     name: "Рис",
     group: "Бакалія",
     category: "Крупи й макарони",
@@ -2222,13 +2158,13 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/rice.webp",
-    description: "Рис довгозерний, 1 кг",
-    fullDescription: `Розсипчастий довгозерний рис.
+    description: "Довгозерний і розсипчастий, 1кг",
+    fullDescription: `Білий рис, що не злипається.
 
 Для плову, гарнірів і салатів.`,
   },
   {
-    id: 140,
+    id: 136,
     name: "Вівсяні пластівці",
     group: "Бакалія",
     category: "Крупи й макарони",
@@ -2238,13 +2174,13 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/oat-flakes.webp",
-    description: "Вівсяні пластівці, 800 г",
-    fullDescription: `Пластівці з цільного вівса.
+    description: "Із цільного вівса, 800г",
+    fullDescription: `Натуральні пластівці без добавок.
 
-Для каші, гранол і печива.`,
+Для каші, граноли та печива.`,
   },
   {
-    id: 141,
+    id: 137,
     name: "Булгур",
     group: "Бакалія",
     category: "Крупи й макарони",
@@ -2254,29 +2190,29 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/bulgur.webp",
-    description: "Булгур, 800 г",
-    fullDescription: `Подрібнена пропарена пшениця.
+    description: "Пропарена дроблена пшениця, 800г",
+    fullDescription: `Крупа з приємним горіховим присмаком.
 
 Для табуле, гарнірів і фаршированих овочів.`,
   },
   {
-    id: 142,
+    id: 138,
     name: "Кускус",
     group: "Бакалія",
     category: "Крупи й макарони",
     price: 75,
     onSale: false,
     discount: 0,
-    isNew: false,
+    isNew: true,
     inStock: true,
     image: "/img/products/couscous.webp",
-    description: "Кускус, 500 г",
-    fullDescription: `Дрібна крупа з твердої пшениці.
+    description: "Із твердої пшениці, 500г",
+    fullDescription: `Дрібна крупа, що готується за лічені хвилини.
 
-Готується за 5 хвилин, смачний із овочами.`,
+Смачний з овочами та м’ясом.`,
   },
   {
-    id: 143,
+    id: 139,
     name: "Пшоно",
     group: "Бакалія",
     category: "Крупи й макарони",
@@ -2284,31 +2220,31 @@ const products = [
     onSale: false,
     discount: 0,
     isNew: false,
-    inStock: false,
+    inStock: true,
     image: "/img/products/millet.webp",
-    description: "Пшоно, 1 кг",
-    fullDescription: `Золотисте пшоно.
+    description: "Золотисте шліфоване, 1кг",
+    fullDescription: `Крупа з м’яким смаком.
 
-Для каш, куліша та супів.`,
+Для каш, кулішу та супів.`,
   },
   {
-    id: 144,
+    id: 140,
     name: "Перловка",
     group: "Бакалія",
     category: "Крупи й макарони",
     price: 30,
     onSale: true,
     discount: 25,
-    isNew: true,
+    isNew: false,
     inStock: true,
     image: "/img/products/pearl-barley.webp",
-    description: "Перлова крупа, 1 кг",
-    fullDescription: `Цільне ячмінне зерно.
+    description: "Шліфований ячмінь, 1кг",
+    fullDescription: `Поживна перлова крупа.
 
 Для супів, рагу та гарнірів.`,
   },
   {
-    id: 145,
+    id: 141,
     name: "Кіноа",
     group: "Бакалія",
     category: "Крупи й макарони",
@@ -2318,13 +2254,13 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/quinoa.webp",
-    description: "Кіноа біла, 400 г",
-    fullDescription: `Крупа з високим вмістом білка.
+    description: "Біла, багата на білок, 400г",
+    fullDescription: `Крупа з ніжним горіховим смаком.
 
 Для салатів, гарнірів і боулів.`,
   },
   {
-    id: 146,
+    id: 142,
     name: "Спагеті",
     group: "Бакалія",
     category: "Крупи й макарони",
@@ -2334,13 +2270,13 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/spaghetti.webp",
-    description: "Спагеті, 500 г",
-    fullDescription: `Спагеті з твердих сортів пшениці.
+    description: "Із твердих сортів пшениці, 500г",
+    fullDescription: `Довга паста, що тримає форму.
 
-Для болоньєзе, карбонари та пасти з морепродуктами.`,
+Для болоньєзе, карбонари та морепродуктів.`,
   },
   {
-    id: 147,
+    id: 143,
     name: "Локшина",
     group: "Бакалія",
     category: "Крупи й макарони",
@@ -2348,31 +2284,31 @@ const products = [
     onSale: false,
     discount: 0,
     isNew: false,
-    inStock: true,
+    inStock: false,
     image: "/img/products/noodles.webp",
-    description: "Яєчна локшина, 400 г",
-    fullDescription: `Широка яєчна локшина.
+    description: "Яєчна широка, 400г",
+    fullDescription: `Локшина за домашнім рецептом.
 
 Для супів і пасти з вершковим соусом.`,
   },
   {
-    id: 148,
+    id: 144,
     name: "Гранола",
     group: "Бакалія",
     category: "Крупи й макарони",
     price: 130,
     onSale: true,
     discount: 30,
-    isNew: false,
+    isNew: true,
     inStock: true,
     image: "/img/products/granola.webp",
-    description: "Гранола з горіхами, 400 г",
-    fullDescription: `Запечені вівсяні пластівці з горіхами та медом.
+    description: "Запечена з горіхами та медом, 400г",
+    fullDescription: `Хрусткі вівсяні пластівці з горіхами.
 
-Додавайте до йогурту чи молока на сніданок.`,
+Додайте до йогурту чи молока на сніданок.`,
   },
   {
-    id: 149,
+    id: 145,
     name: "Насіння льону",
     group: "Бакалія",
     category: "Крупи й макарони",
@@ -2382,29 +2318,29 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/flax-seeds.webp",
-    description: "Насіння льону, 200 г",
-    fullDescription: `Корисне насіння льону.
+    description: "Цільне, багате на клітковину, 200г",
+    fullDescription: `Натуральне насіння льону.
 
 Додавайте до каш, випічки та смузі.`,
   },
   {
-    id: 150,
+    id: 146,
     name: "Квасоля",
     group: "Бакалія",
     category: "Бобові",
     price: 85,
     onSale: false,
     discount: 0,
-    isNew: true,
+    isNew: false,
     inStock: true,
     image: "/img/products/beans.webp",
-    description: "Квасоля червона, 1 кг",
-    fullDescription: `Червона квасоля.
+    description: "Червона суха, 1кг",
+    fullDescription: `Добірна червона квасоля.
 
 Для борщу, лобіо та салатів.`,
   },
   {
-    id: 151,
+    id: 147,
     name: "Сочевиця",
     group: "Бакалія",
     category: "Бобові",
@@ -2414,13 +2350,13 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/lentils.webp",
-    description: "Сочевиця, 1 кг",
-    fullDescription: `Сочевиця, що швидко вариться.
+    description: "Швидко вариться, 1кг",
+    fullDescription: `Поживна сочевиця з м’яким смаком.
 
-Для супів, гарнірів і веганських котлет.`,
+Для супів, гарнірів і рослинних котлет.`,
   },
   {
-    id: 152,
+    id: 148,
     name: "Нут",
     group: "Бакалія",
     category: "Бобові",
@@ -2430,13 +2366,13 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/chickpeas.webp",
-    description: "Нут, 1 кг",
-    fullDescription: `Великий нут.
+    description: "Великий турецький горох, 1кг",
+    fullDescription: `Добірний нут.
 
 Для хумусу, супів і салатів.`,
   },
   {
-    id: 153,
+    id: 149,
     name: "Горох",
     group: "Бакалія",
     category: "Бобові",
@@ -2446,29 +2382,29 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/peas.webp",
-    description: "Горох колотий, 1 кг",
-    fullDescription: `Жовтий колотий горох.
+    description: "Жовтий колотий, 1кг",
+    fullDescription: `Сухий горох, що добре розварюється.
 
 Для горохового супу та пюре.`,
   },
   {
-    id: 154,
+    id: 150,
     name: "Борошно",
     group: "Бакалія",
     category: "Борошно й цукор",
     price: 30,
     onSale: false,
     discount: 0,
-    isNew: false,
+    isNew: true,
     inStock: true,
     image: "/img/products/flour.webp",
-    description: "Борошно пшеничне вищого ґатунку, 1 кг",
-    fullDescription: `Пшеничне борошно для домашньої випічки.
+    description: "Пшеничне вищого ґатунку, 1кг",
+    fullDescription: `Біле борошно для домашньої випічки.
 
 Для хліба, пирогів, вареників і млинців.`,
   },
   {
-    id: 155,
+    id: 151,
     name: "Цукор",
     group: "Бакалія",
     category: "Борошно й цукор",
@@ -2478,29 +2414,29 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/sugar.webp",
-    description: "Цукор білий, 1 кг",
-    fullDescription: `Білий кристалічний цукор.
+    description: "Білий кристалічний, 1кг",
+    fullDescription: `Цукор із цукрових буряків.
 
 Для випічки, напоїв і заготовок.`,
   },
   {
-    id: 156,
+    id: 152,
     name: "Цукор коричневий",
     group: "Бакалія",
     category: "Борошно й цукор",
     price: 90,
     onSale: true,
     discount: 15,
-    isNew: true,
+    isNew: false,
     inStock: true,
     image: "/img/products/brown-sugar.webp",
-    description: "Цукор тростинний, 500 г",
-    fullDescription: `Тростинний цукор із карамельним смаком.
+    description: "Тростинний, із карамельним смаком, 500г",
+    fullDescription: `Нерафінований тростинний цукор.
 
-Для кави, випічки та гранол.`,
+Для кави, випічки та граноли.`,
   },
   {
-    id: 157,
+    id: 153,
     name: "Панірувальні сухарі",
     group: "Бакалія",
     category: "Борошно й цукор",
@@ -2508,16 +2444,16 @@ const products = [
     onSale: false,
     discount: 0,
     isNew: false,
-    inStock: false,
+    inStock: true,
     image: "/img/products/breadcrumbs.webp",
-    description: "Панірувальні сухарі, 400 г",
-    fullDescription: `Сухарі з пшеничного хліба.
+    description: "Із пшеничного хліба, 400г",
+    fullDescription: `Дрібні хрусткі сухарі.
 
 Для котлет, відбивних і запіканок.`,
   },
   {
-    id: 158,
-    name: "Оливкова олія Extra Virgin",
+    id: 154,
+    name: "Оливкова олія",
     group: "Бакалія",
     category: "Олія, оцет, соуси",
     price: 295,
@@ -2525,15 +2461,15 @@ const products = [
     discount: 0,
     isNew: false,
     inStock: true,
-    image: "/img/mainimg.png",
-    description: "Оливкова олія Extra Virgin",
-    fullDescription: `Оливкова олія першого холодного віджиму.
+    image: "/img/products/olive-oil.webp",
+    description: "Першого холодного віджиму, 500мл",
+    fullDescription: `Олія найвищого ґатунку з насиченим ароматом.
 
-Має насичений аромат і м’який смак. Підходить для салатів, пасти та маринадів.`,
+Для салатів, пасти та маринадів.`,
   },
   {
-    id: 159,
-    name: "Майонез Провансаль 200г",
+    id: 155,
+    name: "Майонез",
     group: "Бакалія",
     category: "Олія, оцет, соуси",
     price: 52,
@@ -2541,30 +2477,30 @@ const products = [
     discount: 0,
     isNew: false,
     inStock: true,
-    image: "/img/mainimg.png",
-    description: "Майонез Провансаль",
-    fullDescription: `Класичний майонез із густою текстурою та ніжним смаком.
+    image: "/img/products/mayonnaise.webp",
+    description: "Класичний, густий, 200г",
+    fullDescription: `Майонез із ніжним смаком.
 
-Підходить для салатів, закусок і соусів.`,
+Для салатів, закусок і соусів.`,
   },
   {
-    id: 160,
+    id: 156,
     name: "Соняшникова олія",
     group: "Бакалія",
     category: "Олія, оцет, соуси",
     price: 85,
     onSale: true,
     discount: 20,
-    isNew: false,
+    isNew: true,
     inStock: true,
     image: "/img/products/sunflower-oil.webp",
-    description: "Олія нерафінована, 1 л",
-    fullDescription: `Ароматна нерафінована олія.
+    description: "Нерафінована, холодного віджиму, 1л",
+    fullDescription: `Ароматна олія зі смаком смаженого насіння.
 
 Для салатів, вінегрету та квашеної капусти.`,
   },
   {
-    id: 161,
+    id: 157,
     name: "Оцет яблучний",
     group: "Бакалія",
     category: "Олія, оцет, соуси",
@@ -2572,31 +2508,31 @@ const products = [
     onSale: false,
     discount: 0,
     isNew: false,
-    inStock: true,
+    inStock: false,
     image: "/img/products/vinegar.webp",
-    description: "Яблучний оцет 6%, 500 мл",
-    fullDescription: `Натуральний яблучний оцет.
+    description: "Натуральний, 6%, 500мл",
+    fullDescription: `Оцет природного бродіння з яблук.
 
 Для заправок, маринадів і консервації.`,
   },
   {
-    id: 162,
+    id: 158,
     name: "Оцет винний червоний",
     group: "Бакалія",
     category: "Олія, оцет, соуси",
     price: 75,
     onSale: false,
     discount: 0,
-    isNew: true,
+    isNew: false,
     inStock: true,
     image: "/img/products/vinegar-red.webp",
-    description: "Червоний винний оцет, 500 мл",
-    fullDescription: `Оцет із червоного вина з фруктовими нотами.
+    description: "Із фруктовими нотами, 500мл",
+    fullDescription: `Оцет із червоного вина.
 
 Для салатних заправок і маринадів.`,
   },
   {
-    id: 163,
+    id: 159,
     name: "Томатна паста",
     group: "Бакалія",
     category: "Олія, оцет, соуси",
@@ -2606,13 +2542,13 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/tomato-paste.webp",
-    description: "Томатна паста, 400 г",
-    fullDescription: `Густа паста зі стиглих томатів.
+    description: "Густа, зі стиглих помідорів, 400г",
+    fullDescription: `Паста з насиченим томатним смаком.
 
 Для борщу, соусів і тушкування.`,
   },
   {
-    id: 164,
+    id: 160,
     name: "Кетчуп",
     group: "Бакалія",
     category: "Олія, оцет, соуси",
@@ -2622,13 +2558,13 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/ketchup.webp",
-    description: "Кетчуп томатний, 450 г",
-    fullDescription: `Класичний томатний кетчуп.
+    description: "Класичний томатний, 450г",
+    fullDescription: `Кетчуп зі стиглих помідорів.
 
 До м’яса, картоплі та бутербродів.`,
   },
   {
-    id: 165,
+    id: 161,
     name: "Гірчиця",
     group: "Бакалія",
     category: "Олія, оцет, соуси",
@@ -2638,29 +2574,29 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/mustard.webp",
-    description: "Гірчиця, 130 г",
-    fullDescription: `Гірчиця середньої гостроти.
+    description: "Середньої гостроти, 130г",
+    fullDescription: `Пікантна гірчиця.
 
-До холодцю, м’яса й ковбасок, для заправок.`,
+До холодцю, м’яса й ковбасок, а також для заправок.`,
   },
   {
-    id: 166,
+    id: 162,
     name: "Аджика",
     group: "Бакалія",
     category: "Олія, оцет, соуси",
     price: 65,
     onSale: false,
     discount: 0,
-    isNew: false,
+    isNew: true,
     inStock: true,
     image: "/img/products/adjika.webp",
-    description: "Аджика домашня, 300 г",
-    fullDescription: `Пікантна приправа з перцю й часнику.
+    description: "Домашня з перцю й часнику, 300г",
+    fullDescription: `Гостра ароматна приправа.
 
 До м’яса, шашлику та бутербродів.`,
   },
   {
-    id: 167,
+    id: 163,
     name: "Хумус",
     group: "Бакалія",
     category: "Олія, оцет, соуси",
@@ -2670,29 +2606,29 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/hummus.webp",
-    description: "Хумус класичний, 200 г",
-    fullDescription: `Паста з нуту з тахіні та лимоном.
+    description: "Нутова паста з тахіні, 200г",
+    fullDescription: `Ніжний хумус із лимонним соком.
 
 До овочів, піти та бутербродів.`,
   },
   {
-    id: 168,
+    id: 164,
     name: "Сіль",
     group: "Бакалія",
     category: "Спеції",
     price: 15,
     onSale: true,
     discount: 30,
-    isNew: true,
+    isNew: false,
     inStock: true,
     image: "/img/products/salt.webp",
-    description: "Сіль кухонна, 1 кг",
-    fullDescription: `Кухонна сіль дрібного помелу.
+    description: "Кухонна дрібного помелу, 1кг",
+    fullDescription: `Харчова сіль на щодень.
 
 Для приготування страв і консервації.`,
   },
   {
-    id: 169,
+    id: 165,
     name: "Чорний перець",
     group: "Бакалія",
     category: "Спеції",
@@ -2700,15 +2636,15 @@ const products = [
     onSale: false,
     discount: 0,
     isNew: false,
-    inStock: false,
+    inStock: true,
     image: "/img/products/black-pepper.webp",
-    description: "Перець чорний горошок, 50 г",
-    fullDescription: `Ароматний чорний перець.
+    description: "Горошком, 50г",
+    fullDescription: `Ароматний цільний перець.
 
 Для бульйонів, маринадів і млинка.`,
   },
   {
-    id: 170,
+    id: 166,
     name: "Паприка",
     group: "Бакалія",
     category: "Спеції",
@@ -2718,13 +2654,13 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/paprika.webp",
-    description: "Паприка солодка мелена, 50 г",
-    fullDescription: `Солодка паприка з насиченим кольором.
+    description: "Солодка мелена, 50г",
+    fullDescription: `Паприка з насиченим кольором.
 
 Для м’яса, супів і соусів.`,
   },
   {
-    id: 171,
+    id: 167,
     name: "Куркума",
     group: "Бакалія",
     category: "Спеції",
@@ -2734,29 +2670,29 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/turmeric.webp",
-    description: "Куркума мелена, 50 г",
-    fullDescription: `Яскрава спеція з теплим смаком.
+    description: "Мелена, з теплим смаком, 50г",
+    fullDescription: `Яскрава жовта спеція.
 
-Для рису, супів, каррі та напоїв.`,
+Для рису, супів, карі та напоїв.`,
   },
   {
-    id: 172,
+    id: 168,
     name: "Кориця",
     group: "Бакалія",
     category: "Спеції",
     price: 45,
     onSale: true,
     discount: 10,
-    isNew: false,
+    isNew: true,
     inStock: true,
     image: "/img/products/cinnamon.webp",
-    description: "Кориця в паличках, 30 г",
+    description: "У паличках, 30г",
     fullDescription: `Ароматні палички кориці.
 
 Для глінтвейну, випічки та десертів.`,
   },
   {
-    id: 173,
+    id: 169,
     name: "Лавровий лист",
     group: "Бакалія",
     category: "Спеції",
@@ -2764,16 +2700,16 @@ const products = [
     onSale: false,
     discount: 0,
     isNew: false,
-    inStock: true,
+    inStock: false,
     image: "/img/products/bay-leaf.webp",
-    description: "Лавровий лист, 10 г",
-    fullDescription: `Сушений лавровий лист.
+    description: "Сушений цільний, 10г",
+    fullDescription: `Листя з пряним ароматом.
 
 Для супів, бульйонів і маринадів.`,
   },
   {
-    id: 174,
-    name: "Фісташки солоні 250 г",
+    id: 170,
+    name: "Фісташки солоні",
     group: "Бакалія",
     category: "Горіхи й сухофрукти",
     price: 325,
@@ -2782,29 +2718,29 @@ const products = [
     isNew: true,
     inStock: true,
     image: "/img/products/pistachios.webp",
-    description: "Смажені солоні фісташки",
-    fullDescription: `Фісташки зі злегка солоним смаком та хрусткою текстурою.
+    description: "Смажені й хрусткі, 250г",
+    fullDescription: `Фісташки з легким солоним смаком.
 
-Ідеальний перекус або додаток до напоїв.`,
+Для перекусу та до напоїв.`,
   },
   {
-    id: 175,
+    id: 171,
     name: "Мигдаль",
     group: "Бакалія",
     category: "Горіхи й сухофрукти",
-    price: 85,
+    price: 150,
     onSale: false,
     discount: 0,
     isNew: false,
     inStock: true,
     image: "/img/products/almonds.webp",
-    description: "Мигдаль смажений, 250 г",
-    fullDescription: `Хрусткий смажений мигдаль із м’яким горіховим смаком.
+    description: "Смажений, 250г",
+    fullDescription: `Хрусткий мигдаль із м’яким смаком.
 
-Підходить для перекусу, випічки та сніданків.`,
+Для перекусу, випічки та сніданків.`,
   },
   {
-    id: 176,
+    id: 172,
     name: "Волоські горіхи",
     group: "Бакалія",
     category: "Горіхи й сухофрукти",
@@ -2814,13 +2750,13 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/walnuts.webp",
-    description: "Волоський горіх очищений, 1 кг",
-    fullDescription: `Очищені ядра волоського горіха.
+    description: "Очищені ядра, 1кг",
+    fullDescription: `Добірні волоські горіхи нового врожаю.
 
 Для випічки, салатів і перекусу.`,
   },
   {
-    id: 177,
+    id: 173,
     name: "Фундук",
     group: "Бакалія",
     category: "Горіхи й сухофрукти",
@@ -2830,29 +2766,29 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/hazelnuts.webp",
-    description: "Фундук, 300 г",
-    fullDescription: `Хрусткий фундук.
+    description: "Очищений і хрусткий, 300г",
+    fullDescription: `Добірний лісовий горіх.
 
-Для десертів, гранол і перекусу.`,
+Для десертів, граноли та перекусу.`,
   },
   {
-    id: 178,
+    id: 174,
     name: "Кеш'ю",
     group: "Бакалія",
     category: "Горіхи й сухофрукти",
     price: 160,
     onSale: false,
     discount: 0,
-    isNew: false,
+    isNew: true,
     inStock: true,
     image: "/img/products/cashews.webp",
-    description: "Кеш’ю, 250 г",
-    fullDescription: `Ніжні вершкові горіхи кеш’ю.
+    description: "Ніжний вершковий смак, 250г",
+    fullDescription: `Цільні горіхи кеш’ю.
 
-Смачні як перекус і в азійських стравах.`,
+Для перекусу та азійських страв.`,
   },
   {
-    id: 179,
+    id: 175,
     name: "Арахіс",
     group: "Бакалія",
     category: "Горіхи й сухофрукти",
@@ -2862,29 +2798,29 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/peanuts.webp",
-    description: "Арахіс смажений, 300 г",
-    fullDescription: `Смажений арахіс.
+    description: "Смажений, 300г",
+    fullDescription: `Хрусткий арахіс із насиченим смаком.
 
 Для перекусу, соусів і випічки.`,
   },
   {
-    id: 180,
+    id: 176,
     name: "Гарбузове насіння",
     group: "Бакалія",
     category: "Горіхи й сухофрукти",
     price: 70,
     onSale: true,
     discount: 20,
-    isNew: true,
+    isNew: false,
     inStock: true,
     image: "/img/products/pumpkin-seeds.webp",
-    description: "Гарбузове насіння очищене, 200 г",
-    fullDescription: `Очищене гарбузове насіння.
+    description: "Очищене, 200г",
+    fullDescription: `Зелені ядра гарбузового насіння.
 
 Додавайте до салатів, каш і хліба.`,
   },
   {
-    id: 181,
+    id: 177,
     name: "Курага",
     group: "Бакалія",
     category: "Горіхи й сухофрукти",
@@ -2894,13 +2830,13 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/dried-apricots.webp",
-    description: "Курага, 300 г",
-    fullDescription: `Сушені абрикоси.
+    description: "Сушені солодкі абрикоси, 300г",
+    fullDescription: `М’яка курага з медовим присмаком.
 
 Для компотів, плову та перекусу.`,
   },
   {
-    id: 182,
+    id: 178,
     name: "Чорнослив",
     group: "Бакалія",
     category: "Горіхи й сухофрукти",
@@ -2908,15 +2844,15 @@ const products = [
     onSale: false,
     discount: 0,
     isNew: false,
-    inStock: false,
+    inStock: true,
     image: "/img/products/prunes.webp",
-    description: "Чорнослив без кісточки, 300 г",
-    fullDescription: `М’який чорнослив.
+    description: "М’який, без кісточок, 300г",
+    fullDescription: `Сушена слива з кисло-солодким смаком.
 
 Для м’ясних страв, десертів і компотів.`,
   },
   {
-    id: 183,
+    id: 179,
     name: "Родзинки",
     group: "Бакалія",
     category: "Горіхи й сухофрукти",
@@ -2926,29 +2862,29 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/raisins.webp",
-    description: "Родзинки світлі, 300 г",
-    fullDescription: `Солодкі родзинки без кісточок.
+    description: "Світлі, без кісточок, 300г",
+    fullDescription: `Солодкий сушений виноград.
 
 Для кексів, сирників і плову.`,
   },
   {
-    id: 184,
+    id: 180,
     name: "Фініки",
     group: "Бакалія",
     category: "Горіхи й сухофрукти",
     price: 95,
     onSale: true,
     discount: 25,
-    isNew: false,
+    isNew: true,
     inStock: true,
     image: "/img/products/dates.webp",
-    description: "Фініки, 300 г",
-    fullDescription: `Солодкі м’які фініки.
+    description: "Солодкі й м’які, 300г",
+    fullDescription: `Фініки з карамельним смаком.
 
-Природна солодкість до чаю та смузі.`,
+Природна солодкість до чаю та для смузі.`,
   },
   {
-    id: 185,
+    id: 181,
     name: "Мед акацієвий",
     group: "Бакалія",
     category: "Мед і варення",
@@ -2958,30 +2894,30 @@ const products = [
     isNew: true,
     inStock: true,
     image: "/img/products/honey.webp",
-    description: "Натуральний акацієвий мед",
-    fullDescription: `Світлий мед із ніжним квітковим ароматом.
+    description: "Світлий, із пасіки, 500г",
+    fullDescription: `Натуральний мед із ніжним квітковим ароматом.
 
-Підходить для чаю, десертів або випічки.`,
+Для чаю, десертів і випічки.`,
   },
   {
-    id: 186,
-    name: "Варення",
+    id: 182,
+    name: "Полуничне варення",
     group: "Бакалія",
     category: "Мед і варення",
     price: 95,
     onSale: false,
     discount: 0,
-    isNew: true,
-    inStock: true,
+    isNew: false,
+    inStock: false,
     image: "/img/products/jam.webp",
-    description: "Варення полуничне, 350 г",
-    fullDescription: `Домашнє варення з цілими ягодами.
+    description: "Із цілими ягодами, 350г",
+    fullDescription: `Варення за домашнім рецептом.
 
 До млинців, сирників і чаю.`,
   },
   // ===== ХЛІБ І ВИПІЧКА =====
   {
-    id: 187,
+    id: 183,
     name: "Хліб цільнозерновий",
     group: "Хліб і випічка",
     category: "Хліб",
@@ -2990,42 +2926,30 @@ const products = [
     discount: 0,
     isNew: true,
     inStock: true,
-    image: "/img/mainimg.png",
-    description: "Цільнозерновий хліб",
-    fullDescription: `Ароматний хліб із цільнозернового борошна.`,
+    image: "/img/products/wholegrain-bread.webp",
+    description: "Із борошна цільного помелу, 500г",
+    fullDescription: `Ароматний хліб, багатий на клітковину.
+
+Для корисних сніданків і бутербродів.`,
   },
   {
-    id: 188,
-    name: "Хліб білий нарізний",
-    group: "Хліб і випічка",
-    category: "Хліб",
-    price: 32,
-    onSale: false,
-    discount: 0,
-    isNew: false,
-    inStock: true,
-    image: "/img/mainimg.png",
-    description: "Білий пшеничний хліб",
-    fullDescription: `М’який пшеничний хліб із ніжною текстурою.`,
-  },
-  {
-    id: 189,
+    id: 184,
     name: "Житній хліб",
     group: "Хліб і випічка",
     category: "Хліб",
     price: 45,
-    onSale: false,
-    discount: 0,
+    onSale: true,
+    discount: 30,
     isNew: false,
     inStock: true,
     image: "/img/products/rye-bread.webp",
-    description: "Хліб житній, 700 г",
-    fullDescription: `Щільний житній хліб на заквасці.
+    description: "На натуральній заквасці, 700г",
+    fullDescription: `Щільний хліб із легкою кислинкою.
 
 До борщу, сала та бутербродів.`,
   },
   {
-    id: 190,
+    id: 185,
     name: "Багет",
     group: "Хліб і випічка",
     category: "Хліб",
@@ -3035,61 +2959,61 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/baguette.webp",
-    description: "Багет, 250 г",
-    fullDescription: `Багет із хрусткою скоринкою.
+    description: "Із хрусткою скоринкою, 250г",
+    fullDescription: `Французький батон із легким м’якушем.
 
 Для брускет, бутербродів і сирної тарілки.`,
   },
   {
-    id: 191,
+    id: 186,
     name: "Чіабата",
     group: "Хліб і випічка",
     category: "Хліб",
     price: 40,
     onSale: false,
     discount: 0,
-    isNew: false,
+    isNew: true,
     inStock: true,
     image: "/img/products/ciabatta.webp",
-    description: "Чіабата, 300 г",
-    fullDescription: `Італійський хліб із пористим м’якушем.
+    description: "Пористий м’якуш, 300г",
+    fullDescription: `Італійський хліб із тонкою скоринкою.
 
-Для сендвічів і до оливкової олії.`,
+Для сендвічів і з оливковою олією.`,
   },
   {
-    id: 192,
+    id: 187,
     name: "Фокача",
     group: "Хліб і випічка",
     category: "Хліб",
     price: 65,
-    onSale: true,
-    discount: 30,
-    isNew: true,
-    inStock: true,
-    image: "/img/products/focaccia.webp",
-    description: "Фокача з розмарином, 350 г",
-    fullDescription: `Плоский італійський хліб з оливковою олією.
-
-Смачна до супу та як закуска.`,
-  },
-  {
-    id: 193,
-    name: "Лаваш",
-    group: "Хліб і випічка",
-    category: "Хліб",
-    price: 30,
     onSale: false,
     discount: 0,
     isNew: false,
     inStock: true,
+    image: "/img/products/focaccia.webp",
+    description: "З розмарином та олією, 350г",
+    fullDescription: `Пухкий плоский італійський хліб.
+
+Смачна до супу та як закуска.`,
+  },
+  {
+    id: 188,
+    name: "Лаваш",
+    group: "Хліб і випічка",
+    category: "Хліб",
+    price: 30,
+    onSale: true,
+    discount: 10,
+    isNew: false,
+    inStock: true,
     image: "/img/products/lavash.webp",
-    description: "Лаваш тонкий, 3 шт.",
-    fullDescription: `Тонкий вірменський лаваш.
+    description: "Тонкий вірменський, 3шт",
+    fullDescription: `М’які тонкі листи лаваша.
 
 Для шаурми, рулетів і запіканок.`,
   },
   {
-    id: 194,
+    id: 189,
     name: "Піта",
     group: "Хліб і випічка",
     category: "Хліб",
@@ -3099,13 +3023,13 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/pita.webp",
-    description: "Піта, 4 шт.",
-    fullDescription: `Пшеничні коржі з кишенею.
+    description: "Пшеничні коржі з кишенею, 4шт",
+    fullDescription: `М’яка піта.
 
-Для начинки овочами, м’ясом або хумусом.`,
+Наповніть овочами, м’ясом або хумусом.`,
   },
   {
-    id: 195,
+    id: 190,
     name: "Булочка з маком",
     group: "Хліб і випічка",
     category: "Випічка",
@@ -3114,60 +3038,62 @@ const products = [
     discount: 0,
     isNew: false,
     inStock: true,
-    image: "/img/mainimg.png",
-    description: "Булочка з маком",
-    fullDescription: `Здобна булочка з маком, м’яка та ароматна.`,
+    image: "/img/products/poppy-seed-bun.webp",
+    description: "Здобна, щедро посипана маком, 1шт",
+    fullDescription: `М’яка ароматна булочка з маком.
+
+Смачна до чаю, кави чи молока.`,
   },
   {
-    id: 196,
-    name: "Круасани",
+    id: 191,
+    name: "Круасан вершковий",
     group: "Хліб і випічка",
     category: "Випічка",
     price: 35,
-    onSale: true,
-    discount: 10,
-    isNew: false,
-    inStock: true,
-    image: "/img/products/croissants.webp",
-    description: "Круасан вершковий, 1 шт.",
-    fullDescription: `Листковий круасан на вершковому маслі.
-
-Для сніданку з кавою, з варенням або сиром.`,
-  },
-  {
-    id: 197,
-    name: "Булочка з корицею",
-    group: "Хліб і випічка",
-    category: "Випічка",
-    price: 38,
     onSale: false,
     discount: 0,
     isNew: false,
     inStock: true,
-    image: "/img/products/cinnamon-bun.webp",
-    description: "Булочка з корицею, 1 шт.",
-    fullDescription: `Здобна булочка з корицею та глазур’ю.
+    image: "/img/products/croissants.webp",
+    description: "Листковий, на вершковому маслі, 1шт",
+    fullDescription: `Хрусткий круасан із ніжною серединою.
 
-Чудово смакує теплою до кави.`,
+До кави, з варенням або сиром.`,
   },
   {
-    id: 198,
+    id: 192,
+    name: "Булочка з корицею",
+    group: "Хліб і випічка",
+    category: "Випічка",
+    price: 38,
+    onSale: true,
+    discount: 15,
+    isNew: true,
+    inStock: true,
+    image: "/img/products/cinnamon-bun.webp",
+    description: "Здобна, з глазур’ю, 1шт",
+    fullDescription: `Ароматна булочка з корицею.
+
+Найсмачніша теплою до кави.`,
+  },
+  {
+    id: 193,
     name: "Пампушки",
     group: "Хліб і випічка",
     category: "Випічка",
     price: 50,
     onSale: false,
     discount: 0,
-    isNew: true,
+    isNew: false,
     inStock: true,
     image: "/img/products/pampushky.webp",
-    description: "Пампушки з часником, 6 шт.",
-    fullDescription: `Пухкі пампушки з часниковою заправкою.
+    description: "Пухкі, з часниковою заправкою, 6шт",
+    fullDescription: `Домашні пампушки з печі.
 
 Найкраща пара до борщу.`,
   },
   {
-    id: 199,
+    id: 194,
     name: "Яблучний пиріг",
     group: "Хліб і випічка",
     category: "Випічка",
@@ -3177,28 +3103,14 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/apple-pie.webp",
-    description: "Яблучний пиріг, 800 г",
-    fullDescription: `Домашній пиріг із соковитими яблуками та корицею.
+    description: "Із соковитими яблуками, 800г",
+    fullDescription: `Домашній пиріг з яблуками та корицею.
 
 Смачний із кулькою морозива.`,
   },
   // ===== СОЛОДОЩІ =====
   {
-    id: 200,
-    name: "Цукерки шоколадні 200г",
-    group: "Солодощі",
-    category: "Печиво й цукерки",
-    price: 125,
-    onSale: false,
-    discount: 0,
-    isNew: false,
-    inStock: true,
-    image: "/img/mainimg.png",
-    description: "Асорті шоколадних цукерок",
-    fullDescription: `Набір шоколадних цукерок із різними начинками.`,
-  },
-  {
-    id: 201,
+    id: 195,
     name: "Вівсяне печиво",
     group: "Солодощі",
     category: "Печиво й цукерки",
@@ -3206,31 +3118,31 @@ const products = [
     onSale: false,
     discount: 0,
     isNew: false,
-    inStock: true,
+    inStock: false,
     image: "/img/products/oat-cookies.webp",
-    description: "Вівсяне печиво, 300 г",
-    fullDescription: `Хрустке печиво з вівсяних пластівців.
+    description: "Хрустке домашнє, 300г",
+    fullDescription: `Печиво з вівсяних пластівців.
 
 До чаю, молока чи кави.`,
   },
   {
-    id: 202,
+    id: 196,
     name: "Пряники",
     group: "Солодощі",
     category: "Печиво й цукерки",
     price: 70,
-    onSale: false,
-    discount: 0,
+    onSale: true,
+    discount: 20,
     isNew: false,
     inStock: true,
     image: "/img/products/gingerbread.webp",
-    description: "Пряники медові, 400 г",
-    fullDescription: `М’які пряники з медом і прянощами.
+    description: "Медові з прянощами, 400г",
+    fullDescription: `М’які пряники зі святковим ароматом.
 
-Святковий смак до чаю.`,
+Приємні ласощі до чаю.`,
   },
   {
-    id: 203,
+    id: 197,
     name: "Зефір",
     group: "Солодощі",
     category: "Печиво й цукерки",
@@ -3240,29 +3152,29 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/zefir.webp",
-    description: "Зефір ванільний, 300 г",
-    fullDescription: `Повітряний зефір на яблучному пюре.
+    description: "Ванільний на яблучному пюре, 300г",
+    fullDescription: `Повітряний зефір із ніжним смаком.
 
-Ніжний десерт до чаю.`,
+Легкий десерт до чаю.`,
   },
   {
-    id: 204,
+    id: 198,
     name: "Пастила",
     group: "Солодощі",
     category: "Печиво й цукерки",
     price: 95,
-    onSale: true,
-    discount: 15,
+    onSale: false,
+    discount: 0,
     isNew: true,
     inStock: true,
     image: "/img/products/pastila.webp",
-    description: "Пастила яблучна, 200 г",
-    fullDescription: `Фруктова пастила з печених яблук.
+    description: "Яблучна, без зайвого цукру, 200г",
+    fullDescription: `Пастила з печених яблук.
 
-Солодощі без зайвого цукру.`,
+Фруктові ласощі для всієї родини.`,
   },
   {
-    id: 205,
+    id: 199,
     name: "Мармелад",
     group: "Солодощі",
     category: "Печиво й цукерки",
@@ -3272,29 +3184,29 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/marmalade.webp",
-    description: "Мармелад фруктовий, 300 г",
-    fullDescription: `Яскравий жувальний мармелад.
+    description: "Фруктовий жувальний, 300г",
+    fullDescription: `Яскравий мармелад із фруктовим смаком.
 
 Ласощі для дітей і дорослих.`,
   },
   {
-    id: 206,
+    id: 200,
     name: "Халва",
     group: "Солодощі",
     category: "Печиво й цукерки",
     price: 75,
-    onSale: false,
-    discount: 0,
+    onSale: true,
+    discount: 25,
     isNew: false,
     inStock: true,
     image: "/img/products/halva.webp",
-    description: "Халва соняшникова, 300 г",
-    fullDescription: `Розсипчаста халва з соняшникового насіння.
+    description: "Соняшникова розсипчаста, 300г",
+    fullDescription: `Халва з добірного насіння.
 
 До чаю та кави.`,
   },
   {
-    id: 207,
+    id: 201,
     name: "Козинаки",
     group: "Солодощі",
     category: "Печиво й цукерки",
@@ -3304,13 +3216,13 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/kozinaky.webp",
-    description: "Козинаки соняшникові, 150 г",
-    fullDescription: `Хрусткі козинаки з насіння та меду.
+    description: "Соняшникові з медом, 150г",
+    fullDescription: `Хрусткі козинаки з насіння.
 
-Енергійний солодкий перекус.`,
+Поживний солодкий перекус.`,
   },
   {
-    id: 208,
+    id: 202,
     name: "Чорний шоколад 70%",
     group: "Солодощі",
     category: "Шоколад",
@@ -3319,12 +3231,14 @@ const products = [
     discount: 0,
     isNew: false,
     inStock: false,
-    image: "/img/mainimg.png",
-    description: "Темний шоколад 70%",
-    fullDescription: `Шоколад із високим вмістом какао та насиченим смаком.`,
+    image: "/img/products/dark-chocolate.webp",
+    description: "Насичений смак какао, 100г",
+    fullDescription: `Темний шоколад із високим вмістом какао.
+
+Для тих, хто любить шоколад із легкою гірчинкою.`,
   },
   {
-    id: 209,
+    id: 203,
     name: "Кекс голландський",
     group: "Солодощі",
     category: "Торти й тістечка",
@@ -3334,13 +3248,13 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/dutch-cake.webp",
-    description: "Класичний кекс",
-    fullDescription: `Кекс із ніжною текстурою та солодким ароматом.
+    description: "Ніжний, за класичним рецептом, 400г",
+    fullDescription: `Пухкий кекс із солодким ароматом.
 
-Підходить до чаю або кави.`,
+Підходить до чаю чи кави.`,
   },
   {
-    id: 210,
+    id: 204,
     name: "Сирник львівський",
     group: "Солодощі",
     category: "Торти й тістечка",
@@ -3350,11 +3264,13 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/lviv-syrnyk.webp",
-    description: "Львівський сирник",
-    fullDescription: `Традиційний сирний десерт із шоколадною глазур’ю.`,
+    description: "Із шоколадною глазур’ю, 150г",
+    fullDescription: `Традиційний львівський сирний десерт.
+
+Ніжний сир і шоколад до кави.`,
   },
   {
-    id: 211,
+    id: 205,
     name: "Еклери",
     group: "Солодощі",
     category: "Торти й тістечка",
@@ -3364,29 +3280,29 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/eclairs.webp",
-    description: "Еклери із заварним кремом, 6 шт.",
+    description: "Із заварним кремом, 6шт",
     fullDescription: `Заварні тістечка з ніжним кремом.
 
 Класичний десерт до кави.`,
   },
   {
-    id: 212,
+    id: 206,
     name: "Лимонне тістечко",
     group: "Солодощі",
     category: "Торти й тістечка",
     price: 75,
-    onSale: true,
-    discount: 20,
+    onSale: false,
+    discount: 0,
     isNew: false,
     inStock: true,
     image: "/img/products/lemon-cake.webp",
-    description: "Лимонне тістечко, 1 шт.",
-    fullDescription: `Тістечко з лимонним кремом.
+    description: "Із лимонним кремом, 1шт",
+    fullDescription: `Тістечко з освіжною цитрусовою кислинкою.
 
-Освіжаючий десерт із цитрусовою кислинкою.`,
+Легкий десерт до чаю.`,
   },
   {
-    id: 213,
+    id: 207,
     name: "Медовик",
     group: "Солодощі",
     category: "Торти й тістечка",
@@ -3396,111 +3312,63 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/honey-cake.webp",
-    description: "Торт медовик, 1 кг",
-    fullDescription: `Медові коржі зі сметанним кремом.
+    description: "Медові коржі та сметанний крем, 1кг",
+    fullDescription: `Домашній торт із ніжними коржами.
 
-Улюблений домашній торт.`,
+Улюблене частування для свята.`,
   },
   // ===== НАПОЇ =====
   {
-    id: 214,
-    name: "Нектар екзотичний 1 л",
-    group: "Напої",
-    category: "Соки",
-    price: 78,
-    onSale: false,
-    discount: 0,
-    isNew: false,
-    inStock: false,
-    image: "/img/mainimg.png",
-    description: "Фруктовий нектар",
-    fullDescription: `Нектар із суміші екзотичних фруктів.
-
-Має солодкий освіжаючий смак і яскравий аромат.`,
-  },
-  {
-    id: 215,
+    id: 208,
     name: "Яблучний сік",
     group: "Напої",
     category: "Соки",
     price: 75,
-    onSale: false,
-    discount: 0,
+    onSale: true,
+    discount: 30,
     isNew: false,
     inStock: true,
     image: "/img/products/apple-juice.webp",
-    description: "Сік яблучний прямого віджиму, 1 л",
-    fullDescription: `Натуральний сік зі стиглих яблук.
+    description: "Прямого віджиму, 1л",
+    fullDescription: `Сік зі стиглих яблук.
 
-Без додавання цукру та консервантів.`,
+Без доданого цукру та консервантів.`,
   },
   {
-    id: 216,
+    id: 209,
     name: "Апельсиновий сік",
     group: "Напої",
     category: "Соки",
     price: 110,
-    onSale: true,
-    discount: 25,
-    isNew: true,
-    inStock: true,
+    onSale: false,
+    discount: 0,
+    isNew: false,
+    inStock: false,
     image: "/img/products/orange-juice.webp",
-    description: "Сік апельсиновий, 1 л",
-    fullDescription: `Сік зі свіжих апельсинів.
+    description: "Зі стиглих апельсинів, 1л",
+    fullDescription: `Сік із яскравим цитрусовим смаком.
 
 Освіжає та бадьорить зранку.`,
   },
   {
-    id: 217,
+    id: 210,
     name: "Томатний сік",
     group: "Напої",
     category: "Соки",
     price: 60,
     onSale: false,
     discount: 0,
-    isNew: false,
+    isNew: true,
     inStock: true,
     image: "/img/products/tomato-juice.webp",
-    description: "Сік томатний, 1 л",
-    fullDescription: `Густий томатний сік із сіллю.
+    description: "Густий, із сіллю, 1л",
+    fullDescription: `Сік зі стиглих помідорів.
 
 Смачний охолодженим, із перцем і зеленню.`,
   },
   {
-    id: 218,
-    name: "Кола 1,75 л",
-    group: "Напої",
-    category: "Вода й газовані",
-    price: 54,
-    onSale: true,
-    discount: 20,
-    isNew: false,
-    inStock: true,
-    image: "https://images.silpo.ua/v2/products/1600x1600/webp/461594b7-13ae-46ee-8c02-fa2d31bbaa37.png",
-    description: "Газований напій Cola",
-    fullDescription: `Газований напій із карамельним смаком.
-
-Освіжає та чудово підходить для вечірок або перекусу.`,
-  },
-  {
-    id: 219,
-    name: "Тонік рожевий",
-    group: "Напої",
-    category: "Вода й газовані",
-    price: 52,
-    onSale: false,
-    discount: 0,
-    isNew: false,
-    inStock: true,
-    image: "https://images.silpo.ua/v2/products/1600x1600/webp/9bc3b6bd-8fb2-4162-981e-37b5c96c4101.png",
-    description: "Ягідний тонік",
-    fullDescription: `Сильногазований тонік із легкими ягідними нотами.
-
-Освіжаючий смак із легкою гірчинкою. Підходить для коктейлів.`,
-  },
-  {
-    id: 220,
-    name: "Вода негазована 1,5л",
+    id: 211,
+    name: "Вода негазована",
     group: "Напої",
     category: "Вода й газовані",
     price: 24,
@@ -3508,62 +3376,46 @@ const products = [
     discount: 0,
     isNew: false,
     inStock: true,
-    image: "/img/mainimg.png",
-    description: "Питна негазована вода",
-    fullDescription: `Чиста негазована питна вода.
+    image: "/img/products/sparkling-water.webp",
+    description: "Чиста питна, 1,5л",
+    fullDescription: `Негазована вода з м’яким смаком.
 
-Підходить для щоденного вживання та підтримання водного балансу.`,
+Для пиття та приготування напоїв.`,
   },
   {
-    id: 221,
+    id: 212,
     name: "Квас",
     group: "Напої",
     category: "Вода й газовані",
     price: 45,
-    onSale: false,
-    discount: 0,
+    onSale: true,
+    discount: 10,
     isNew: false,
-    inStock: false,
+    inStock: true,
     image: "/img/products/kvass.webp",
-    description: "Квас живий, 1 л",
-    fullDescription: `Квас природного бродіння.
+    description: "Природного бродіння, 1л",
+    fullDescription: `Живий квас із хлібним смаком.
 
-Освіжає в спеку, підходить для окрошки.`,
+Освіжає в спеку та підходить для окрошки.`,
   },
   {
-    id: 222,
+    id: 213,
     name: "Комбуча",
     group: "Напої",
     category: "Вода й газовані",
     price: 75,
     onSale: false,
     discount: 0,
-    isNew: true,
-    inStock: true,
-    image: "/img/products/kombucha.webp",
-    description: "Комбуча, 330 мл",
-    fullDescription: `Ферментований чайний напій.
-
-Легкий кисло-солодкий смак із природними бульбашками.`,
-  },
-  {
-    id: 223,
-    name: "Вода газована",
-    group: "Напої",
-    category: "Вода й газовані",
-    price: 25,
-    onSale: false,
-    discount: 0,
     isNew: false,
     inStock: true,
-    image: "/img/products/sparkling-water.webp",
-    description: "Мінеральна газована вода, 1,5 л",
-    fullDescription: `Природна мінеральна вода з газом.
+    image: "/img/products/kombucha.webp",
+    description: "Ферментований чайний напій, 330мл",
+    fullDescription: `Напій із природними бульбашками.
 
-Втамовує спрагу та освіжає.`,
+Легкий кисло-солодкий смак для освіження.`,
   },
   {
-    id: 224,
+    id: 214,
     name: "Кава в дріп-пакетах",
     group: "Напої",
     category: "Кава",
@@ -3572,62 +3424,46 @@ const products = [
     discount: 0,
     isNew: false,
     inStock: true,
-    image: "https://images.silpo.ua/v2/products/1600x1600/webp/76a41ff9-3041-4da7-ba46-54fb111c1e55.png",
-    description: "Кава в дріп-пакетах",
-    fullDescription: `Мелена кава в зручних дріп-пакетах для швидкого заварювання.
+    image: "/img/products/drip-coffee.webp",
+    description: "Мелена, для швидкого заварювання, 10шт",
+    fullDescription: `Кава зі збалансованим смаком і насиченим ароматом.
 
-Має насичений аромат та збалансований смак.`,
+Потрібні лише чашка та окріп.`,
   },
   {
-    id: 225,
-    name: "Кавові капсули з карамеллю",
-    group: "Напої",
-    category: "Кава",
-    price: 185,
-    onSale: false,
-    discount: 0,
-    isNew: false,
-    inStock: true,
-    image: "https://images.silpo.ua/v2/products/1600x1600/webp/3201936a-9fa7-4d43-89e4-816cd02fcf7a.png",
-    description: "Карамельні кавові капсули",
-    fullDescription: `Капсули для кавомашин із ніжним ароматом карамелі.
-
-Мають м’який смак із солодкими нотами.`,
-  },
-  {
-    id: 226,
+    id: 215,
     name: "Кава в зернах",
     group: "Напої",
     category: "Кава",
-    price: 420,
+    price: 620,
     onSale: false,
     discount: 0,
     isNew: false,
     inStock: true,
     image: "/img/products/coffee-beans.webp",
-    description: "Кава в зернах, 1 кг",
-    fullDescription: `Свіжообсмажені зерна арабіки.
+    description: "Свіжообсмажена арабіка, 1кг",
+    fullDescription: `Добірні зерна з насиченим ароматом.
 
 Для еспресо та фільтр-кави.`,
   },
   {
-    id: 227,
+    id: 216,
     name: "Кава мелена",
     group: "Напої",
     category: "Кава",
     price: 160,
-    onSale: false,
-    discount: 0,
-    isNew: false,
+    onSale: true,
+    discount: 15,
+    isNew: true,
     inStock: true,
     image: "/img/products/ground-coffee.webp",
-    description: "Кава мелена, 250 г",
-    fullDescription: `Мелена кава середнього обсмаження.
+    description: "Середнього обсмаження, 250г",
+    fullDescription: `Ароматна мелена арабіка.
 
 Для турки, френч-преса та гейзерної кавоварки.`,
   },
   {
-    id: 228,
+    id: 217,
     name: "Зелений чай байховий",
     group: "Напої",
     category: "Чай",
@@ -3636,14 +3472,14 @@ const products = [
     discount: 0,
     isNew: false,
     inStock: true,
-    image: "/img/mainimg.png",
-    description: "Листовий зелений чай",
-    fullDescription: `Натуральний зелений чай із легким трав’янистим ароматом.
+    image: "/img/products/green-tea.webp",
+    description: "Листовий, із трав’яними нотами, 100г",
+    fullDescription: `Натуральний зелений чай із легким ароматом.
 
-Підходить для щоденного чаювання.`,
+Для щоденного чаювання.`,
   },
   {
-    id: 229,
+    id: 218,
     name: "Чорний чай",
     group: "Напої",
     category: "Чай",
@@ -3653,13 +3489,13 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/black-tea.webp",
-    description: "Чай чорний листовий, 100 г",
-    fullDescription: `Листовий чорний чай із насиченим смаком.
+    description: "Листовий, насичений, 100г",
+    fullDescription: `Чорний чай із глибоким смаком і кольором.
 
-Класичний чай на кожен день.`,
+Класика на кожен день.`,
   },
   {
-    id: 230,
+    id: 219,
     name: "Трав'яний чай",
     group: "Напої",
     category: "Чай",
@@ -3669,110 +3505,110 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/herbal-tea.webp",
-    description: "Трав’яний збір, 50 г",
-    fullDescription: `Збір із карпатських трав.
+    description: "Збір карпатських трав, 50г",
+    fullDescription: `Ароматний напій без кофеїну.
 
-Ароматний чай без кофеїну на вечір.`,
+Приємний вибір для спокійного вечора.`,
   },
   // ===== ЗАМОРОЖЕНЕ ТА ЗАГОТОВКИ =====
   {
-    id: 231,
+    id: 220,
     name: "Вареники",
     group: "Заморожене та заготовки",
     category: "Заморожене",
     price: 150,
-    onSale: false,
-    discount: 0,
+    onSale: true,
+    discount: 20,
     isNew: false,
     inStock: true,
     image: "/img/products/varenyky.webp",
-    description: "Вареники з картоплею, 1 кг",
-    fullDescription: `Вареники ручної ліпки з картоплею.
+    description: "З картоплею, ручної ліпки, 1кг",
+    fullDescription: `Вареники за домашнім рецептом.
 
 Подавайте зі сметаною та смаженою цибулею.`,
   },
   {
-    id: 232,
+    id: 221,
     name: "Пельмені",
     group: "Заморожене та заготовки",
     category: "Заморожене",
     price: 190,
-    onSale: true,
-    discount: 30,
+    onSale: false,
+    discount: 0,
     isNew: false,
-    inStock: true,
+    inStock: false,
     image: "/img/products/pelmeni.webp",
-    description: "Пельмені домашні, 1 кг",
-    fullDescription: `Пельмені зі свининою та яловичиною.
+    description: "Домашні, свинина та яловичина, 1кг",
+    fullDescription: `Пельмені з соковитою начинкою.
 
-Варіть 7–8 хвилин після закипання.`,
+Варіть кілька хвилин після закипання.`,
   },
   {
-    id: 233,
+    id: 222,
     name: "Млинці",
     group: "Заморожене та заготовки",
     category: "Заморожене",
     price: 120,
     onSale: false,
     discount: 0,
-    isNew: false,
+    isNew: true,
     inStock: true,
     image: "/img/products/crepes.webp",
-    description: "Млинці з сиром, 500 г",
-    fullDescription: `Тонкі млинці з кисломолочним сиром.
+    description: "З кисломолочним сиром, 500г",
+    fullDescription: `Тонкі млинці з ніжною начинкою.
 
-Розігрійте на пательні та подавайте зі сметаною.`,
+Розігрійте на пательні й подайте зі сметаною.`,
   },
   {
-    id: 234,
+    id: 223,
     name: "Заморожені овочі",
     group: "Заморожене та заготовки",
     category: "Заморожене",
     price: 75,
     onSale: false,
     discount: 0,
-    isNew: true,
+    isNew: false,
     inStock: true,
     image: "/img/products/frozen-vegetables.webp",
-    description: "Овочева суміш, 400 г",
-    fullDescription: `Суміш заморожених овочів.
+    description: "Суміш для швидких страв, 400г",
+    fullDescription: `Овочі, заморожені свіжими.
 
 Для рагу, супів і гарнірів.`,
   },
   {
-    id: 235,
+    id: 224,
     name: "Заморожена вишня",
     group: "Заморожене та заготовки",
     category: "Заморожене",
     price: 95,
-    onSale: false,
-    discount: 0,
+    onSale: true,
+    discount: 25,
     isNew: false,
-    inStock: false,
+    inStock: true,
     image: "/img/products/frozen-cherries.webp",
-    description: "Вишня без кісточки, 500 г",
-    fullDescription: `Заморожена вишня без кісточок.
+    description: "Без кісточок, 500г",
+    fullDescription: `Стигла вишня швидкого заморожування.
 
 Для вареників, компотів і випічки.`,
   },
   {
-    id: 236,
+    id: 225,
     name: "Листкове тісто",
     group: "Заморожене та заготовки",
     category: "Заморожене",
     price: 75,
-    onSale: true,
-    discount: 10,
+    onSale: false,
+    discount: 0,
     isNew: false,
     inStock: true,
     image: "/img/products/puff-pastry.webp",
-    description: "Тісто листкове, 500 г",
-    fullDescription: `Листкове тісто на маслі.
+    description: "Заморожене, на вершковому маслі, 500г",
+    fullDescription: `Готове листкове тісто.
 
 Для круасанів, пирогів і наполеона.`,
   },
   {
-    id: 237,
+    id: 226,
     name: "Морозиво",
     group: "Заморожене та заготовки",
     category: "Заморожене",
@@ -3782,13 +3618,13 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/ice-cream.webp",
-    description: "Морозиво вершкове, 500 г",
-    fullDescription: `Вершкове морозиво з натурального молока.
+    description: "Вершкове з натурального молока, 500г",
+    fullDescription: `Ніжне морозиво з вершковим смаком.
 
 Смачне саме по собі та з ягодами.`,
   },
   {
-    id: 238,
+    id: 227,
     name: "Квашена капуста",
     group: "Заморожене та заготовки",
     category: "Квашене й мариноване",
@@ -3798,45 +3634,45 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/sauerkraut.webp",
-    description: "Капуста квашена, 1 кг",
-    fullDescription: `Хрустка капуста з морквою.
+    description: "Хрустка з морквою, 1кг",
+    fullDescription: `Капуста природного квашення.
 
 Для салатів, вареників і бігосу.`,
   },
   {
-    id: 239,
+    id: 228,
     name: "Кімчі",
     group: "Заморожене та заготовки",
     category: "Квашене й мариноване",
     price: 95,
-    onSale: false,
-    discount: 0,
-    isNew: false,
+    onSale: true,
+    discount: 30,
+    isNew: true,
     inStock: true,
     image: "/img/products/kimchi.webp",
-    description: "Кімчі, 400 г",
-    fullDescription: `Гостра квашена пекінська капуста.
+    description: "Гостра квашена капуста, 400г",
+    fullDescription: `Пекінська капуста за корейським рецептом.
 
-Корейська закуска до рису та м’яса.`,
+Пікантна закуска до рису та м’яса.`,
   },
   {
-    id: 240,
+    id: 229,
     name: "Квашені огірки",
     group: "Заморожене та заготовки",
     category: "Квашене й мариноване",
     price: 90,
-    onSale: true,
-    discount: 15,
-    isNew: true,
+    onSale: false,
+    discount: 0,
+    isNew: false,
     inStock: true,
     image: "/img/products/fermented-cucumbers.webp",
-    description: "Огірки квашені, 1 кг",
-    fullDescription: `Бочкові огірки з кропом і часником.
+    description: "Бочкові з кропом і часником, 1кг",
+    fullDescription: `Огірки природного квашення.
 
 Для розсольника, олів’є та закуски.`,
   },
   {
-    id: 241,
+    id: 230,
     name: "Мариновані огірки",
     group: "Заморожене та заготовки",
     category: "Квашене й мариноване",
@@ -3846,13 +3682,13 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/pickled-cucumbers.webp",
-    description: "Огірки мариновані, 1 л",
-    fullDescription: `Хрусткі мариновані огірочки.
+    description: "Хрусткі маленькі огірочки, 1л",
+    fullDescription: `Огірки в пряному маринаді.
 
 Класична закуска до столу.`,
   },
   {
-    id: 242,
+    id: 231,
     name: "Квашені помідори",
     group: "Заморожене та заготовки",
     category: "Квашене й мариноване",
@@ -3862,121 +3698,42 @@ const products = [
     isNew: false,
     inStock: true,
     image: "/img/products/fermented-tomatoes.webp",
-    description: "Помідори квашені, 1 кг",
-    fullDescription: `Бочкові помідори з прянощами.
+    description: "Бочкові з прянощами, 1кг",
+    fullDescription: `Помідори природного квашення.
 
 Домашня закуска до картоплі та м’яса.`,
   },
   {
-    id: 243,
+    id: 232,
     name: "Мариновані помідори",
     group: "Заморожене та заготовки",
     category: "Квашене й мариноване",
     price: 85,
-    onSale: false,
-    discount: 0,
+    onSale: true,
+    discount: 10,
     isNew: false,
     inStock: true,
     image: "/img/products/pickled-tomatoes.webp",
-    description: "Помідори мариновані, 1 л",
-    fullDescription: `Солодкуваті мариновані помідори.
+    description: "Солодкуваті, у маринаді, 1л",
+    fullDescription: `Соковиті помідори з прянощами.
 
 Смачні до м’яса й картоплі.`,
   },
   {
-    id: 244,
-    name: "Маринований часник",
-    group: "Заморожене та заготовки",
-    category: "Квашене й мариноване",
-    price: 70,
-    onSale: true,
-    discount: 20,
-    isNew: false,
-    inStock: true,
-    image: "/img/products/pickled-garlic.webp",
-    description: "Часник маринований, 300 г",
-    fullDescription: `Ніжний маринований часник.
-
-Пікантна закуска до м’яса.`,
-  },
-  {
-    id: 245,
+    id: 233,
     name: "Мариновані гриби",
     group: "Заморожене та заготовки",
     category: "Квашене й мариноване",
     price: 120,
     onSale: false,
     discount: 0,
-    isNew: false,
-    inStock: true,
-    image: "/img/products/marinated-mushrooms.webp",
-    description: "Гриби мариновані, 500 г",
-    fullDescription: `Мариновані лісові гриби.
-
-Закуска до святкового столу.`,
-  },
-  // ===== АЛКОГОЛЬ =====
-  {
-    id: 246,
-    name: "Віскі шотландський купажований",
-    group: "Алкоголь",
-    category: "Алкоголь",
-    price: 780,
-    onSale: false,
-    discount: 0,
-    isNew: false,
-    inStock: true,
-    image: "https://images.silpo.ua/v2/products/1000x1000/webp/eb6420ad-a5e3-4ce5-8b90-1886b0bfc120.png",
-    description: "Шотландський віскі",
-    fullDescription: `Купажований шотландський віскі з м’яким смаком.
-
-Має нотки карамелі та дуба.`,
-  },
-  {
-    id: 247,
-    name: "Просекко Extra Dry",
-    group: "Алкоголь",
-    category: "Алкоголь",
-    price: 645,
-    onSale: false,
-    discount: 0,
-    isNew: false,
-    inStock: true,
-    image: "https://images.silpo.ua/v2/products/1600x1600/webp/ab017af7-780e-4f90-9dcb-d25fe2c8861f.png",
-    description: "Ігристе вино Extra Dry",
-    fullDescription: `Ігристе вино зі свіжим фруктовим ароматом.
-
-Підходить для святкових подій та аперитивів.`,
-  },
-  {
-    id: 248,
-    name: "Просекко Brut",
-    group: "Алкоголь",
-    category: "Алкоголь",
-    price: 920,
-    onSale: true,
-    discount: 25,
     isNew: true,
     inStock: true,
-    image: "https://images.silpo.ua/v2/products/1600x1600/webp/5c908603-c030-426f-8716-764ea16e558d.png",
-    description: "Ігристе вино Brut",
-    fullDescription: `Сухе ігристе вино з легкими цитрусовими нотами.
+    image: "/img/products/marinated-mushrooms.webp",
+    description: "Лісові, у пряному маринаді, 500г",
+    fullDescription: `Добірні гриби за домашнім рецептом.
 
-Добре поєднується із закусками.`,
-  },
-  {
-    id: 249,
-    name: "Пиво світле 0,5л",
-    group: "Алкоголь",
-    category: "Пиво",
-    price: 48,
-    onSale: false,
-    discount: 0,
-    isNew: false,
-    inStock: true,
-    image: "/img/mainimg.png",
-    description: "Світле фільтроване пиво",
-    fullDescription: `Світле пиво з легкою гірчинкою та освіжаючим смаком.`,
+Закуска для святкового столу.`,
   },
 ];
 

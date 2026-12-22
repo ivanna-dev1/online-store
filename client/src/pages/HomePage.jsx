@@ -46,7 +46,7 @@ export default function HomePage() {
         <p className="text-gray-600 text-lg mt-8 mb-4 max-w-2xl text-center leading-relaxed font-medium">
           Шукаєте ідеї для приготування смачних страв? У цьому слайдері ми
           будемо ділитися простими та корисними рецептами з продуктів, які є в
-          нашому магазині. Ви знайдете натхнення для сніданків, обідів та вечер,
+          нашому магазині. Ви знайдете натхнення для сніданків, обідів та вечерь,
           а також дізнаєтесь, як легко приготувати щось нове.
         </p>
         <div className="max-w-230 w-full sm:h-75 h-auto rounded-2xl flex items-center justify-center border border-pink-200 shadow-inner group transition-all">

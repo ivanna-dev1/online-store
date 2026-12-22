@@ -18,7 +18,7 @@ export default function ProductDetailsPage() {
   if (!product) {
     return (
       <div>
-        <h1 className="text-2xl font-bold mb-10 p-5">Product not found 🔍</h1>
+        <h1 className="text-2xl font-bold mb-10 p-5">Товар не знайдено 🔍</h1>
       </div>
     );
   }

@@ -45,23 +45,23 @@ const Totals = ({ subtotal, total, deliveryCost }) => (
   <div className="flex flex-col gap-1">
     <p className="flex justify-between text-gray-600">
       <span>Сума без знижок</span>
-      <span>{subtotal} грн</span>
+      <span>{subtotal}грн</span>
     </p>
     {subtotal - total > 0 && (
       <p className="flex justify-between text-pink-600">
         <span>Знижка</span>
-        <span>-{subtotal - total} грн</span>
+        <span>-{subtotal - total}грн</span>
       </p>
     )}
     {deliveryCost !== null && (
       <p className="flex justify-between text-gray-600">
         <span>Доставка</span>
-        <span>{deliveryCost === 0 ? "Безкоштовно" : `${deliveryCost} грн`}</span>
+        <span>{deliveryCost === 0 ? "Безкоштовно" : `${deliveryCost}грн`}</span>
       </p>
     )}
     <p className="flex justify-between text-2xl font-extrabold text-gray-900 mt-2">
       <span>До сплати</span>
-      <span>{total + (deliveryCost || 0)} грн</span>
+      <span>{total + (deliveryCost || 0)}грн</span>
     </p>
   </div>
 );
@@ -151,7 +151,7 @@ export default function CartPage() {
                 <span>
                   {item.name} × {item.quantity}
                 </span>
-                <span>{item.price * item.quantity} грн</span>
+                <span>{item.price * item.quantity}грн</span>
               </li>
             ))}
           </ul>
@@ -288,12 +288,12 @@ export default function CartPage() {
                   <span className="text-gray-500 text-sm">
                     {method.price === 0 || total >= FREE_DELIVERY_FROM
                       ? "безкоштовно"
-                      : `${method.price} грн`}
+                      : `${method.price}грн`}
                   </span>
                 </label>
               ))}
               <p className="text-xs text-gray-500">
-                Безкоштовна доставка від {FREE_DELIVERY_FROM} грн
+                Безкоштовна доставка від {FREE_DELIVERY_FROM}грн
               </p>
             </div>
             {needsAddress && (
@@ -385,7 +385,7 @@ export default function CartPage() {
                   <span>
                     {item.name} × {item.quantity}
                   </span>
-                  <span>{getFinalPrice(item) * item.quantity} грн</span>
+                  <span>{getFinalPrice(item) * item.quantity}грн</span>
                 </li>
               ))}
             </ul>
@@ -441,7 +441,7 @@ export default function CartPage() {
               </button>
             </div>
             <p className="w-24 text-right font-bold">
-              {getFinalPrice(item) * item.quantity} грн
+              {getFinalPrice(item) * item.quantity}грн
             </p>
             <button
               className="bg-blue-200 border-2 border-red-500 hover:bg-blue-300 font-bold px-3 py-1 rounded-lg"
