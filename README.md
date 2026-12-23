@@ -20,6 +20,7 @@ A learning frontend project: an online store for fresh food with a searchable an
 ## Tech stack
 
 - [React 19](https://react.dev/) + [Vite](https://vite.dev/)
+- [TypeScript](https://www.typescriptlang.org/) (data, utilities and contexts so far; components are next)
 - [React Router](https://reactrouter.com/)
 - [Tailwind CSS 4](https://tailwindcss.com/)
 - [Swiper](https://swiperjs.com/)
@@ -41,12 +42,13 @@ Then open the address Vite prints (usually `http://localhost:5173`).
 
 Run all commands inside `client/`.
 
-| Command         | What it does                                |
-| --------------- | ------------------------------------------- |
-| `npm run dev`   | Starts the development server               |
-| `npm run build` | Builds the project into `dist`              |
-| `npm start`     | Serves the built version (`vite preview`)   |
-| `npm run lint`  | Checks the code with ESLint                 |
+| Command             | What it does                              |
+| ------------------- | ----------------------------------------- |
+| `npm run dev`       | Starts the development server             |
+| `npm run build`     | Builds the project into `dist`            |
+| `npm start`         | Serves the built version (`vite preview`) |
+| `npm run lint`      | Checks the code with ESLint               |
+| `npm run typecheck` | Checks types with TypeScript              |
 
 ## Project structure
 
@@ -65,8 +67,9 @@ src/
 ├── context/      # ProductsContext (products), CartContext (cart)
 ├── pages/        # Home, Catalog, ProductDetails, Cart, Admin, Login
 ├── ProductCard.jsx
-├── products.js   # initial product data
-└── utils.js      # discounted price, catalog links, phone validation
+├── products.ts   # initial product data
+├── types.ts      # product, cart item and order types
+└── utils.ts      # discounted price, catalog links, phone validation
 public/img/       # placeholder for products without a photo
 vercel.json       # serves index.html for all routes
 ```
