@@ -1,14 +1,33 @@
-import { createContext, useContext, useState, useEffect } from "react";
-import { ProductsContext } from "./ProductsContext";
+import {
+  createContext,
+  useContext,
+  useState,
+  useEffect,
+  type ReactNode,
+} from "react";
+import { useProducts } from "./ProductsContext";
+import type { CartItem } from "../types";
 
-const CartContext = createContext();
+interface CartContextValue {
+  cart: CartItem[];
+  addToCart: (productId: number) => void;
+  removeFromCart: (productId: number) => void;
+  incrementQuantity: (productId: number) => void;
+  decrementQuantity: (productId: number) => void;
+  clearCart: () => void;
+  isAvailable: (productId: number) => boolean;
+}
 
-export const CartProvider = ({ children }) => {
-  const { allProducts } = useContext(ProductsContext);
-  const [cart, setCart] = useState(() => {
+const CartContext = createContext<CartContextValue | null>(null);
+
+export const CartProvider = ({ children }: { children: ReactNode }) => {
+  const { allProducts } = useProducts();
+  const [cart, setCart] = useState<CartItem[]>(() => {
     try {
-      const savedCart = JSON.parse(localStorage.getItem("cart_v2"));
-      return Array.isArray(savedCart) ? savedCart : [];
+      const savedCart: unknown = JSON.parse(
+        localStorage.getItem("cart_v2") ?? "null",
+      );
+      return Array.isArray(savedCart) ? (savedCart as CartItem[]) : [];
     } catch {
       return [];
     }
@@ -17,11 +36,10 @@ export const CartProvider = ({ children }) => {
     localStorage.setItem("cart_v2", JSON.stringify(cart));
   }, [cart]);
 
-  const isAvailable = (productId) =>
-    allProducts.find((item) => item.id === Number(productId))?.inStock !==
-    false;
+  const isAvailable = (productId: number) =>
+    allProducts.find((item) => item.id === productId)?.inStock !== false;
 
-  const addToCart = (productId) => {
+  const addToCart = (productId: number) => {
     if (!isAvailable(productId)) return;
     const existInCart = cart.find((item) => item.id === productId);
     if (existInCart) {
@@ -33,12 +51,13 @@ export const CartProvider = ({ children }) => {
         ),
       );
     } else {
-      const product = allProducts.find((item) => item.id === Number(productId));
+      const product = allProducts.find((item) => item.id === productId);
+      if (!product) return;
       setCart([...cart, { ...product, quantity: 1 }]);
     }
   };
 
-  const incrementQuantity = (productId) => {
+  const incrementQuantity = (productId: number) => {
     if (!isAvailable(productId)) return;
     const existInCart = cart.find((item) => item.id === productId);
     if (existInCart) {
@@ -54,7 +73,7 @@ export const CartProvider = ({ children }) => {
     }
   };
 
-  const decrementQuantity = (productId) => {
+  const decrementQuantity = (productId: number) => {
     const existInCart = cart.find((item) => item.id === productId);
     if (existInCart && existInCart.quantity === 1) {
       removeFromCart(productId);
@@ -69,7 +88,7 @@ export const CartProvider = ({ children }) => {
     }
   };
 
-  const removeFromCart = (productId) => {
+  const removeFromCart = (productId: number) => {
     setCart(cart.filter((item) => item.id !== productId));
   };
 
@@ -94,4 +113,10 @@ export const CartProvider = ({ children }) => {
 
 // Контекст замінить Redux, тому окремий файл заради Fast Refresh не створюємо
 // eslint-disable-next-line react-refresh/only-export-components
-export const useCart = () => useContext(CartContext);
+export const useCart = (): CartContextValue => {
+  const context = useContext(CartContext);
+  if (!context) {
+    throw new Error("useCart має бути всередині CartProvider");
+  }
+  return context;
+};
